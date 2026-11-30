@@ -332,10 +332,10 @@
   .reveal .slides section.has-dark-background h2 { color: #ffffff; }
 
   /* Title Slide Styling (Exact Mirror of WS1) */
-  .title-slide-wrap { display: flex; flex-direction: column; justify-content: center; height: 100%; text-align: left; padding: 20px 10px; }
-  .title-slide-wrap h1 { color: #ffffff; font-size: 3.1em; font-weight: 700; line-height: 1.1; margin-bottom: 18px; }
-  .title-slide-wrap .subtitle-main { color: #00d2d6; font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-size: 1.35em; font-weight: 600; line-height: 1.3; margin-bottom: 8px; }
-  .title-slide-wrap .subtitle-sub { color: #e9ecef; font-size: 0.85em; font-weight: 400; margin-bottom: 42px; }
+  .title-slide-wrap { display: flex; flex-direction: column; justify-content: center; height: 100%; text-align: left; padding: 12px 10px; }
+  .title-slide-wrap h1 { color: #ffffff; font-size: 2.4em; font-weight: 700; line-height: 1.08; margin-bottom: 14px; }
+  .title-slide-wrap .subtitle-main { color: #00d2d6; font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-size: 1.22em; font-weight: 600; line-height: 1.28; margin-bottom: 8px; }
+  .title-slide-wrap .subtitle-sub { color: #e9ecef; font-size: 0.82em; font-weight: 400; margin-bottom: 28px; }
   .title-slide-wrap .meta-line { color: #ffffff; font-size: 0.98em; margin-bottom: 6px; }
   .title-slide-wrap .meta-inst { color: #dee2e6; font-size: 0.82em; margin-bottom: 6px; }
 
@@ -613,11 +613,11 @@
   .wf-node p { margin: 0 !important; font-size: 1em !important; line-height: 1.25 !important; }
   .wf-node-teal { border-color: #00a3a6; border-top-color: #00a3a6; background: #e6f6f6; }
   .wf-loop {
-    margin-top: 11px;
+    margin-top: 8px;
     border: 2.5px dashed #7b1fa2;
     background: #f6eef9;
     border-radius: 8px;
-    padding: 10px 15px;
+    padding: 8px 13px;
     font-size: 0.74em;
     line-height: 1.35;
   }
@@ -992,7 +992,7 @@ assets/images/ws2/ws2_oecd_guts_preprint.png
 <div class="center-content" style="justify-content: space-between; padding-top: 6px; min-height: 495px;">
 <p><img data-src="assets/images/ws2/plots/model_process.png" style="max-height: 280px; width: 96%; object-fit: contain;"></p>
 <div style="text-align: center; font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-size: 1.82em; font-weight: 700; color: #005a8c; line-height: 1.36; max-width: 94%;">
-<p>How do <span class="obj-pill">experimental design features (<span class="math inline">\(\mathcal{E}\)</span>)</span> influence <span class="obj-pill">DR and GUTS parameter precision</span>?</p>
+<p>How do <span class="obj-pill">experimental design features (<span class="math inline">\(\mathbf{E}\)</span>)</span> influence <span class="obj-pill">DR and GUTS parameter precision</span>?</p>
 </div>
 <div class="box-grey" data-id="preprint-card" style="width: 94%; font-size: 0.66em; padding: 6px 14px; margin-bottom: 0; text-align: center; color: #495057;">
 <p><strong>Preprint gap:</strong> GUTS runs on legacy OECD datasets, but design impacts on dynamic inference remain unquantified.</p>
@@ -1021,13 +1021,13 @@ Mapping <strong>216 time-resolved survival datasets</strong> across organisms, s
 <p><img data-src="assets/images/ws2/plots/demographics_plot.png" style="max-height: 525px; width: 100%; object-fit: contain;"></p>
 </div>
 </section>
-<section id="dataset-conceptualisation-separating-mathbfn-and-mathcale" class="slide level2 smaller">
-<h2>Dataset Conceptualisation: Separating <span class="math inline">\(\mathbf{N}\)</span> and <span class="math inline">\(\mathcal{E}\)</span></h2>
+<section id="dataset-conceptualisation-separating-mathbfn-and-mathbfe" class="slide level2 smaller">
+<h2>Dataset Conceptualisation: Separating <span class="math inline">\(\mathbf{N}\)</span> and <span class="math inline">\(\mathbf{E}\)</span></h2>
 <div class="flex-row" style="min-height: 465px; align-items: stretch; margin-top: 6px;">
 <div class="flex-col" style="flex: 1.55;">
 <div class="d-outer">
 <div style="text-align: center; font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-weight: 700; font-size: 0.92em; color: #005a8c;">
-Dataset <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathcal{E}\}\)</span>
+Dataset <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span>
 </div>
 <div class="flex-row" style="gap: 12px; flex: 1; align-items: stretch;">
 <div class="d-panel-n">
@@ -1144,7 +1144,7 @@ GUTS / DR Mechanistic Fit → Parameters <span class="math inline">\(\theta\)</s
 </div>
 </div>
 <div class="d-panel-e">
-<p><span class="card-title" style="font-size: 0.86em; color: #6a1b9a; text-align: center;"><span class="math inline">\(\mathcal{E}\)</span> (Experimental Design Context)</span></p>
+<p><span class="card-title" style="font-size: 0.86em; color: #6a1b9a; text-align: center;"><span class="math inline">\(\mathbf{E}\)</span> (Experimental Design Context)</span></p>
 <div class="d-pill">
 Archetype (Organism, Substance)
 </div>
@@ -1163,12 +1163,12 @@ Accompanies <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="m
 </div>
 <div class="flex-col fragment" style="flex: 0.95;">
 <div class="box-teal" style="flex: 1; display: flex; flex-direction: column; justify-content: center; margin-bottom: 0;">
-<p><span class="card-title" style="font-size: 1.02em; color: #005a8c; margin-bottom: 8px;">Dataset Conceptualisation: <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathcal{E}\}\)</span></span></p>
+<p><span class="card-title" style="font-size: 1.02em; color: #005a8c; margin-bottom: 8px;">Dataset Conceptualisation: <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span></span></p>
 <p><em>(Adapted from Baudrot &amp; Charles, 2018)</em></p>
 <ul>
 <li><strong><span class="math inline">\(\mathbf{N}\)</span> (Survival observations):</strong> enters the mechanistic models (<strong>GUTS</strong> / <strong>DR</strong>) directly to estimate parameters <span class="math inline">\(\theta\)</span>.</li>
-<li><strong><span class="math inline">\(\mathcal{E}\)</span> (Experimental design context):</strong> accompanies <span class="math inline">\(\mathbf{N}\)</span> and <span class="math inline">\(\theta\)</span> throughout the analysis without entering calibration directly.</li>
-<li>Next, we categorise <span class="math inline">\(\mathcal{E}\)</span> across all 216 datasets against <strong>OECD TG Constraints</strong> and <strong>Mechanistic Model Requirements</strong>.</li>
+<li><strong><span class="math inline">\(\mathbf{E}\)</span> (Experimental design context):</strong> accompanies <span class="math inline">\(\mathbf{N}\)</span> and <span class="math inline">\(\theta\)</span> throughout the analysis without entering calibration directly.</li>
+<li>Next, we categorise <span class="math inline">\(\mathbf{E}\)</span> across all 216 datasets against <strong>OECD TG Constraints</strong> and <strong>Mechanistic Model Requirements</strong>.</li>
 </ul>
 </div>
 </div>
@@ -1190,11 +1190,11 @@ Accompanies <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="m
 <section id="experimental-design-features-all-216-datasets" class="slide level2 smaller">
 <h2>Experimental Design Features (All 216 Datasets)</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Categorising <span class="math inline">\(\mathcal{E}\)</span> (OECD &amp; Mechanistic rules)</p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Categorising <span class="math inline">\(\mathbf{E}\)</span> (OECD &amp; Mechanistic rules)</p>
 </div>
 <div class="flex-row">
 <div class="flex-col">
-<p>Characterising the <strong>experimental design features (<span class="math inline">\(\mathcal{E}\)</span>)</strong> across all 216 time-resolved survival datasets.</p>
+<p>Characterising the <strong>experimental design features (<span class="math inline">\(\mathbf{E}\)</span>)</strong> across all 216 time-resolved survival datasets.</p>
 <div class="box-grey" style="margin-top: 12px;">
 <p><strong>OECD TG Constraints</strong><br> Minimum experimental criteria specified by each OECD Test Guideline corresponding to our database characteristics.</p>
 </div>
@@ -1210,7 +1210,7 @@ Accompanies <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="m
 <section id="analytical-subset-trout-daphnia" class="slide level2 smaller">
 <h2>Analytical Subset: Trout &amp; Daphnia</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Categorising <span class="math inline">\(\mathcal{E}\)</span> (OECD &amp; Mechanistic rules)</p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Categorising <span class="math inline">\(\mathbf{E}\)</span> (OECD &amp; Mechanistic rules)</p>
 </div>
 <div class="flex-row">
 <div class="flex-col">
@@ -1225,7 +1225,7 @@ Accompanies <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="m
 <div class="fragment box-teal" style="margin-top: 8px;">
 <p><strong>Next Methodological Step</strong></p>
 <ul>
-<li>Define a formal <strong>precision metric</strong> to address our objective: <em>How do <strong>experimental design features (<span class="math inline">\(\mathcal{E}\)</span>)</strong> influence <strong>DR and GUTS parameter precision</strong>?</em></li>
+<li>Define a formal <strong>precision metric</strong> to address our objective: <em>How do <strong>experimental design features (<span class="math inline">\(\mathbf{E}\)</span>)</strong> influence <strong>DR and GUTS parameter precision</strong>?</em></li>
 </ul>
 </div>
 </div>
@@ -1237,7 +1237,7 @@ Accompanies <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="m
 <section id="the-data-analysis-rightarrow-ml-bridge" class="slide level2 smaller">
 <h2>The Data Analysis <span class="math inline">\(\rightarrow\)</span> ML Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathcal{E}\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathbf{E}\)</span></p>
 </div>
 <p class="slide-lead">
 In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step toward ML must be documented.
@@ -1257,7 +1257,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 <section id="the-data-analysis-rightarrow-ml-bridge-1" class="slide level2 smaller">
 <h2>The Data Analysis <span class="math inline">\(\rightarrow\)</span> ML Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathcal{E}\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathbf{E}\)</span></p>
 </div>
 <p class="slide-lead">
 In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step toward ML must be documented.
@@ -1277,7 +1277,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 <section id="the-data-analysis-rightarrow-ml-bridge-2" class="slide level2 smaller">
 <h2>The Data Analysis <span class="math inline">\(\rightarrow\)</span> ML Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathcal{E}\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathbf{E}\)</span></p>
 </div>
 <p class="slide-lead">
 In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step toward ML must be documented.
@@ -1297,7 +1297,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 <section id="the-data-analysis-rightarrow-ml-bridge-3" class="slide level2 smaller">
 <h2>The Data Analysis <span class="math inline">\(\rightarrow\)</span> ML Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathcal{E}\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathbf{E}\)</span></p>
 </div>
 <p class="slide-lead">
 In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step toward ML must be documented.
@@ -1322,7 +1322,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 <section id="the-data-analysis-rightarrow-ml-bridge-4" class="slide level2 smaller">
 <h2>The Data Analysis <span class="math inline">\(\rightarrow\)</span> ML Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathcal{E}\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathbf{E}\)</span></p>
 </div>
 <p class="slide-lead">
 In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step toward ML must be documented.
@@ -1347,7 +1347,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 <section id="the-data-analysis-rightarrow-ml-bridge-5" class="slide level2 smaller">
 <h2>The Data Analysis <span class="math inline">\(\rightarrow\)</span> ML Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathcal{E}\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Fitting <span class="math inline">\(\mathbf{N} \rightarrow \theta\)</span> &amp; summarising precision <span class="math inline">\(Y(\theta)\)</span> across <span class="math inline">\(\mathbf{E}\)</span></p>
 </div>
 <p class="slide-lead">
 In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step toward ML must be documented.
@@ -1372,7 +1372,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 <section id="full-4-step-documented-bridge" class="slide level2 smaller">
 <h2>Full 4-Step Documented Bridge</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Mapping <span class="math inline">\(\mathcal{E} \rightarrow X\)</span> and <span class="math inline">\(\mathbf{N} \rightarrow \theta \rightarrow Y\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Mapping <span class="math inline">\(\mathbf{E} \rightarrow X\)</span> and <span class="math inline">\(\mathbf{N} \rightarrow \theta \rightarrow Y\)</span></p>
 </div>
 <p class="slide-lead">
 Insight 3 from Part 1 in action: exhaust classical statistical methods before invoking non-linear Machine Learning.
@@ -1429,7 +1429,7 @@ Insight 3 from Part 1 in action: exhaust classical statistical methods before in
 <section id="step-1-descriptive-the-feature-translation-matrix" class="slide level2 smaller">
 <h2>Step 1 (Descriptive): The Feature Translation Matrix</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Translating <span class="math inline">\(\mathcal{E} \rightarrow\)</span> continuous <span class="math inline">\(X\)</span> vs.&nbsp;<span class="math inline">\(Y(\theta)\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Translating <span class="math inline">\(\mathbf{E} \rightarrow\)</span> continuous <span class="math inline">\(X\)</span> vs.&nbsp;<span class="math inline">\(Y(\theta)\)</span></p>
 </div>
 <div class="flex-row">
 <div class="flex-col fragment">
@@ -1490,7 +1490,7 @@ extended_hours
 <section id="step-1-descriptive-effect-range-vs.-pui" class="slide level2 smaller">
 <h2>Step 1 (Descriptive): Effect Range vs.&nbsp;PUI</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Translating <span class="math inline">\(\mathcal{E} \rightarrow\)</span> continuous <span class="math inline">\(X\)</span> vs.&nbsp;<span class="math inline">\(Y(\theta)\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Translating <span class="math inline">\(\mathbf{E} \rightarrow\)</span> continuous <span class="math inline">\(X\)</span> vs.&nbsp;<span class="math inline">\(Y(\theta)\)</span></p>
 </div>
 <div class="flex-row">
 <div class="flex-col">
@@ -1551,7 +1551,7 @@ extended_hours
 <section id="steps-2-3-univariate-multivariate-hitting-the-linear-ceiling" class="slide level2 smaller">
 <h2>Steps 2 &amp; 3 (Univariate &amp; Multivariate): Hitting the Linear Ceiling</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Auditing <span class="math inline">\(Y(\theta) \sim X(\mathcal{E})\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Auditing <span class="math inline">\(Y(\theta) \sim X(\mathbf{E})\)</span></p>
 </div>
 <div class="flex-row">
 <div class="flex-col">
@@ -1586,7 +1586,7 @@ extended_hours
 <section id="step-4-ml-audit-random-forest-feature-importance-incmse" class="slide level2 smaller">
 <h2>Step 4 (ML Audit): Random Forest Feature Importance (<code>%IncMSE</code>)</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Auditing <span class="math inline">\(Y(\theta) \sim X(\mathcal{E})\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Auditing <span class="math inline">\(Y(\theta) \sim X(\mathbf{E})\)</span></p>
 </div>
 <div class="flex-row">
 <div class="flex-col" style="flex: 1.05;">
@@ -1627,7 +1627,7 @@ extended_hours
 <section id="applying-the-insight-why-historical-data-are-not-enough" class="slide level2 smaller">
 <h2>Applying the Insight: Why Historical Data Are Not Enough</h2>
 <div class="track-pill">
-<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> · Auditing <span class="math inline">\(Y(\theta) \sim X(\mathcal{E})\)</span></p>
+<p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Auditing <span class="math inline">\(Y(\theta) \sim X(\mathbf{E})\)</span></p>
 </div>
 <div class="flex-row">
 <div class="flex-col">
@@ -1668,7 +1668,7 @@ extended_hours
 <div class="flex-col" style="flex: 1.25;">
 <div class="arch-stage arch-stage-blue" style="height: 100%; justify-content: space-between;">
 <div class="arch-header" style="color: #005a8c;">
-<span>Stage 1: Mechanistic Core — Explicit <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> Flow</span><span class="arch-badge" style="background: #005a8c;">Active in Proof-of-Concept</span>
+<span>Stage 1: Mechanistic Core — Explicit <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> Flow</span><span class="arch-badge" style="background: #005a8c;">Active in Proof-of-Concept</span>
 </div>
 <div class="flex-row" style="gap: 5px; align-items: stretch;">
 <div class="arch-node" style="flex: 0.85; background: #e6f0f7; border-color: #005a8c;">
@@ -1694,7 +1694,7 @@ extended_hours
 </div>
 </div>
 <div class="arch-node" style="background: #ffffff; border: 1.5px dashed #005a8c; padding: 6px 10px;">
-<p><strong><span class="math inline">\(\mathcal{E}\)</span> (Experimental design context)</strong> travels alongside <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="math inline">\(\theta\)</span> <span class="math inline">\(\longrightarrow\)</span> assembled into tabulated matrix <strong><code>[ X(E) | Y(θ) ]</code></strong></p>
+<p><strong><span class="math inline">\(\mathbf{E}\)</span> (Experimental design context)</strong> travels alongside <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="math inline">\(\theta\)</span> <span class="math inline">\(\longrightarrow\)</span> assembled into tabulated matrix <strong><code>[ X(E) | Y(θ) ]</code></strong></p>
 </div>
 </div>
 </div>
@@ -1707,13 +1707,13 @@ extended_hours
 <span>Stage 2: xAI Meta-Model</span><span class="arch-badge" style="background: #018b8d;">Active in Proof-of-Concept</span>
 </div>
 <div class="arch-node" style="padding: 10px 8px;">
-<p><strong>Random Forest (<span class="math inline">\(Y(\theta) \sim X(\mathcal{E})\)</span>)</strong><br>Non-linear mapping from design features to mechanistic performance</p>
+<p><strong>Random Forest (<span class="math inline">\(Y(\theta) \sim X(\mathbf{E})\)</span>)</strong><br>Non-linear mapping from design features to mechanistic performance</p>
 </div>
 <div style="text-align: center; font-size: 0.85em; font-weight: 700; color: #018b8d; line-height: 0.85;">
 ↓
 </div>
 <div class="arch-node" style="padding: 10px 8px; background: #e6f6f6; border-color: #00a3a6;">
-<p><strong>Feature Importance Metric (<code>%IncMSE</code>)</strong><br><em>“How relevant is <span class="math inline">\(X(\mathcal{E})\)</span> to predict <span class="math inline">\(Y(\theta)\)</span>?”</em></p>
+<p><strong>Feature Importance Metric (<code>%IncMSE</code>)</strong><br><em>“How relevant is <span class="math inline">\(X(\mathbf{E})\)</span> to predict <span class="math inline">\(Y(\theta)\)</span>?”</em></p>
 </div>
 </div>
 </div>
@@ -1761,13 +1761,13 @@ extended_hours
 </section>
 <section id="next-step-expanding-stage-2-prospective-simulation-active-learning" class="slide level2 smaller">
 <h2>Next Step: Expanding Stage 2 — Prospective Simulation &amp; Active Learning</h2>
-<p class="slide-lead">
+<p class="slide-lead" style="margin-bottom: 6px !important;">
 Bridging retrospective gaps to prospective design optimisation across synthetic experimental scenarios.
 </p>
-<div class="flex-row" style="gap: 10px; align-items: stretch; margin-top: 6px;">
+<div class="flex-row" style="gap: 10px; align-items: stretch; margin-top: 4px;">
 <div class="flex-col box-grey" style="flex: 0.34; margin-bottom: 0; padding: 10px 12px; justify-content: space-between; text-align: center;">
 <p><span class="card-title" style="font-size: 0.88em; color: #005a8c; margin-bottom: 4px;">Historical Design Gaps</span></p>
-<p><img data-src="assets/images/ws2/plots/mountain_post_rf.png" style="max-height: 125px; width: 100%; object-fit: contain;"></p>
+<p><img data-src="assets/images/ws2/plots/mountain_post_rf.png" style="max-height: 112px; width: 100%; object-fit: contain;"></p>
 <div style="font-size: 0.76em; color: #495057; line-height: 1.25;">
 <em>Sparse coverage outside legacy OECD protocols</em>
 </div>
@@ -1788,7 +1788,7 @@ Bridging retrospective gaps to prospective design optimisation across synthetic 
 →
 </div>
 <div class="wf-node">
-<p><strong>2. Synthetic Designs <span class="math inline">\(\mathcal{E}_i\)</span></strong><br><em>Filling the gaps:</em><br>Poor / Regulatory / Model-Guided</p>
+<p><strong>2. Synthetic Designs <span class="math inline">\(\mathbf{E}_i\)</span></strong><br><em>Filling the gaps:</em><br>Poor / Regulatory / Model-Guided</p>
 </div>
 <div class="arch-flow-arrow" style="flex: 0 0 12px;">
 →
@@ -1814,20 +1814,20 @@ Bridging retrospective gaps to prospective design optimisation across synthetic 
 </div>
 <div class="wf-loop fragment">
 <p><span class="card-title" style="font-size: 0.96em; color: #7b1fa2; margin-bottom: 4px;"><span class="math inline">\(\hookleftarrow\)</span> Perspective: Iterative Bayesian Active Learning (Baudrot &amp; Charles, 2018)</span></p>
-<p><strong>Feedback loop (<code>Stage 2</code> <span class="math inline">\(\rightarrow\)</span> <code>Synthetic Designs</code> <span class="math inline">\(\mathcal{E}_i\)</span>):</strong> Stage 2 acts as a fast surrogate to propose the next most informative experimental design <span class="math inline">\(\mathcal{E}^*\)</span> that maximizes parameter uncertainty reduction under 3Rs constraints—avoiding brute-force MCMC across thousands of uninformative protocols.</p>
+<p><strong>Feedback loop (<code>Stage 2</code> <span class="math inline">\(\rightarrow\)</span> <code>Synthetic Designs</code> <span class="math inline">\(\mathbf{E}_i\)</span>):</strong> Stage 2 acts as a fast surrogate to propose the next most informative experimental design <span class="math inline">\(\mathbf{E}^*\)</span> that maximizes parameter uncertainty reduction under 3Rs constraints—avoiding brute-force MCMC across thousands of uninformative protocols.</p>
 </div>
-<div class="flex-row" style="gap: 18px; margin-top: 12px;">
-<div class="flex-col box-grey" style="margin-bottom: 0;">
+<div class="flex-row" style="gap: 18px; margin-top: 8px;">
+<div class="flex-col box-grey" style="margin-bottom: 0; padding: 9px 13px; font-size: 0.76em;">
 <p><span class="card-title" style="font-size: 0.96em; color: #005a8c; margin-bottom: 4px;">Immediate Goal</span></p>
 <p>Move from identifying <em>which</em> features matter to quantifying <strong>actionable design thresholds</strong> that balance statistical precision with the 3Rs.</p>
 </div>
-<div class="flex-col box-grey" style="margin-bottom: 0;">
+<div class="flex-col box-grey" style="margin-bottom: 0; padding: 9px 13px; font-size: 0.76em;">
 <p><span class="card-title" style="font-size: 0.96em; color: #005a8c; margin-bottom: 4px;">Longer-Term Thesis Horizon</span></p>
 <p>Once reliable model-guided designs are validated, extend the GUTS framework to combined <strong>chemical + climate-change stressors</strong>.</p>
 </div>
 </div>
 <aside class="notes">
-<p>Tie the left thumbnail directly back to the historical response surface gaps we just saw: instead of extrapolating blindly, we sample empirical organism–substance archetypes, systematically fill the design space with synthetic protocols E_i, forward-simulate survival curves N_i, refit GUTS/DR, and validate recommendations via empirical data thinning. Keep the dashed purple feedback loop conceptual here—Stage 2 acting as a fast surrogate to select the next most informative protocol under 3Rs constraints—before bringing the formal formulation into Discussion Point 3.</p>
+<p>Tie the left thumbnail directly back to the historical response surface gaps we just saw: instead of extrapolating blindly, we sample empirical organism–substance archetypes, systematically fill the design space with synthetic protocols E_i, forward-simulate survival curves N_i, refit GUTS/DR, and validate recommendations via empirical data thinning. Keep the dashed purple feedback loop conceptual here—Stage 2 acting as a fast surrogate to select the next most informative protocol under 3Rs constraints—before opening the trade-off with a static optimal-design map in Discussion Point 3.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1849,7 +1849,7 @@ Bridging retrospective gaps to prospective design optimisation across synthetic 
 <strong>The Legacy Mismatch:</strong> Standardised <span style="color: #005a8c;"><strong>OECD experimental designs are</strong></span> not optimised for dynamic mechanistic models like GUTS.
 </li>
 <li class="fragment" style="margin-bottom: 18px;">
-<strong>Structured, Explainable Audit:</strong> Separating <span class="math inline">\(\mathcal{D} = \{\mathcal{E}, \mathbf{N}\}\)</span> inside a two-stage White/Grey Box audit—only after exhausting classical statistics—preserves regulatory auditability.
+<strong>Structured, Explainable Audit:</strong> Separating <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> inside a two-stage White/Grey Box audit—only after exhausting classical statistics—preserves regulatory auditability.
 </li>
 <li class="fragment" style="margin-bottom: 0;">
 <strong>Audit Before Simulation:</strong> Retrospective ML shows <em>what</em> drives precision and exposes historical design gaps, bridging directly to targeted prospective simulation.
@@ -1890,7 +1890,7 @@ Moving from our Proof-of-Concept to the extended Stage 1 + Stage 2 pipeline and 
 <div class="flex-col box-purple" style="margin-bottom: 0; justify-content: flex-start;">
 <p><span class="card-title" style="font-size: 1.06em; color: #7b1fa2; margin-bottom: 12px;">1. Multi-Response Learning</span></p>
 <p>Expanding Stage 1 to jointly include <strong>Precision</strong> (<code>CV</code>, <code>PUI</code>, <code>GoK</code>), <strong>Goodness-of-Fit (GoF)</strong>, and <strong>Predictive Capacity</strong> yields correlated targets <span class="math inline">\(Y(\theta)\)</span>.</p>
-<p>With <span class="math inline">\(n \approx 200\)</span> and collinear design features <span class="math inline">\(X(\mathcal{E})\)</span>, should we move to <strong>multi-output algorithms</strong> (e.g., Multivariate Random Forests) or keep separate single-target models?</p>
+<p>With <span class="math inline">\(n \approx 200\)</span> and collinear design features <span class="math inline">\(X(\mathbf{E})\)</span>, should we move to <strong>multi-output algorithms</strong> (e.g., Multivariate Random Forests) or keep separate single-target models?</p>
 </div>
 <div class="flex-col box-teal" style="margin-bottom: 0; justify-content: flex-start;">
 <p><span class="card-title" style="font-size: 1.06em; color: #005a8c; margin-bottom: 12px;">2. Leakage-Free Data Splitting</span></p>
@@ -1899,12 +1899,11 @@ Moving from our Proof-of-Concept to the extended Stage 1 + Stage 2 pipeline and 
 </div>
 <div class="flex-col box-grey" style="margin-bottom: 0; justify-content: flex-start;">
 <p><span class="card-title" style="font-size: 1.06em; color: #212529; margin-bottom: 12px;">3. Coupling Meta-Models with Iterative Active Learning</span></p>
-<p><em>(Building on Baudrot &amp; Charles, 2018)</em></p>
-<p>How can our <strong>Stage 2 xAI meta-model</strong> serve as a fast surrogate inside an iterative experimental design loop (<span class="math inline">\(\arg\max D_{KL}\)</span> / Bayesian Optimization) under hard <strong>3Rs and budget constraints</strong>?</p>
+<p><em>(Building on Baudrot &amp; Charles, 2018)</em> — Could our <strong>Stage 2 meta-model</strong> act as a fast surrogate to iteratively propose the next most informative experimental design (<span class="math inline">\(\mathbf{E}^*\)</span>) under <strong>3Rs constraints</strong>—or is a static optimal-design map more practical for regulatory guidelines?</p>
 </div>
 </div>
 <aside class="notes">
-<p>Leave this slide on screen for the 15-minute open discussion. Prompt both groups specifically: - Question 1 (AI / Stats): Trade-offs between Multivariate RF / multi-task models vs.&nbsp;separate single-output RFs when n ~ 200 and Stage 1 targets (Precision, GoF, Predictive Capacity) are correlated. Also ask about handling collinearity in permutation importance (conditional permutation importance or SHAP) and whether alternative learners should challenge Random Forest here. - Question 2 (Ecotox + AI): What defines a genuinely independent test split—holding out a study, a substance, or a species–substance pair—without collapsing sample size in sparse taxa? - Question 3 (AI + Ecotox): Connecting our Stage 2 surrogate directly to Baudrot &amp; Charles (2018)’s iterative active learning framework (maximising KL divergence) or Bayesian Optimization under hard 3Rs constraints.</p>
+<p>Leave this slide on screen for the 15-minute open discussion. Prompt both groups specifically: - Question 1 (AI / Stats): Trade-offs between Multivariate RF / multi-task models vs.&nbsp;separate single-output RFs when n ~ 200 and Stage 1 targets (Precision, GoF, Predictive Capacity) are correlated. Also ask about handling collinearity in permutation importance (conditional permutation importance or SHAP) and whether alternative learners should challenge Random Forest here. - Question 2 (Ecotox + AI): What defines a genuinely independent test split—holding out a study, a substance, or a species–substance pair—without collapsing sample size in sparse taxa? - Question 3 (AI + Ecotox): Connecting our Stage 2 surrogate directly to Baudrot &amp; Charles (2018)’s iterative active learning framework vs.&nbsp;building a static optimal-design map for practical regulatory guidelines under hard 3Rs constraints.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;

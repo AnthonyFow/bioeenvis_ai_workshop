@@ -19,7 +19,6 @@ format:
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
         <style>
-        <style>
 
         * { box-sizing: border-box; }
         .reveal { font-family: 'Inter', sans-serif; background: #e9ecef; }
@@ -79,7 +78,7 @@ format:
         }
         .img-card img { margin: 0 !important; object-fit: contain; }
 
-        /* Slide 8 Taxonomy 2x2 Cards (Unclippable Top Label Bar) */
+        /* Slide 8 Taxonomy 2x2 Cards (Enlarged, Unclippable Top Label Bar) */
         .taxo-card {
           background-color: #ffffff;
           border: 1.5px solid #ced4da;
@@ -89,9 +88,9 @@ format:
           justify-content: flex-start;
           align-items: center;
           width: 100%;
-          height: 215px;
-          padding: 6px 8px;
-          gap: 6px;
+          height: 245px;
+          padding: 4px 6px;
+          gap: 4px;
           overflow: hidden;
           box-shadow: 0 3px 6px rgba(0,0,0,0.05);
         }
@@ -100,7 +99,7 @@ format:
           display: flex;
           align-items: center;
           gap: 7px;
-          padding: 4px 7px;
+          padding: 3px 7px;
           background-color: #f1f3f5;
           border-bottom: 1px solid #dee2e6;
           border-radius: 4px;
@@ -110,19 +109,19 @@ format:
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          width: 22px;
-          height: 22px;
+          width: 21px;
+          height: 21px;
           border-radius: 4px;
           background-color: #005a8c;
           color: #ffffff;
           font-family: 'Space Grotesk', sans-serif;
           font-weight: 700;
-          font-size: 0.72em;
+          font-size: 0.70em;
           flex-shrink: 0;
         }
         .taxo-label {
           font-family: 'Space Grotesk', sans-serif;
-          font-size: 0.70em;
+          font-size: 0.68em;
           font-weight: 700;
           color: #005a8c;
           text-align: left;
@@ -137,7 +136,7 @@ format:
           justify-content: center;
         }
         .taxo-img-wrap img {
-          max-height: 148px;
+          max-height: 195px;
           width: auto;
           max-width: 100%;
           object-fit: contain;
@@ -164,22 +163,22 @@ format:
         }
 
         /* Compact Reference Footers */
-        .ref-footer { font-size: 0.50em; text-align: left; margin-top: 10px; line-height: 1.32; color: #5c636a; border-top: 1px solid #ced4da; padding-top: 5px; }
+        .ref-footer { font-size: 0.50em; text-align: left; margin-top: 8px; line-height: 1.30; color: #5c636a; border-top: 1px solid #ced4da; padding-top: 5px; }
 
         /* Concept Bubbles for Taxonomy Morph (Slides 9 -> 10) */
-        .bubble-cloud { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; padding: 28px 16px; }
-        .pill { display: inline-block; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 0.75em; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+        .bubble-cloud { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; padding: 24px 14px; }
+        .pill { display: inline-block; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 0.68em; line-height: 1.25; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
         .pill-grey { background: #dee2e6; color: #212529; border: 1.5px solid #868e96; }
         .pill-teal { background: #d3f2f2; color: #004d50; border: 1.5px solid #00a3a6; }
         .pill-blue { background: #d6e9f8; color: #003b5c; border: 1.5px solid #005a8c; }
         .pill-red  { background: #fde2e2; color: #8c1d18; border: 1.5px solid #e53935; }
 
         /* Nested Taxonomy Containers (Slide 10) */
-        .nest-ai  { background: #f8f9fa; border: 2.5px solid #005a8c; border-radius: 12px; padding: 11px 14px; }
-        .nest-ml  { background: #e6f6f6; border: 2px solid #00a3a6; border-radius: 10px; padding: 9px 12px; margin-top: 6px; }
-        .nest-dl  { background: #d6e9f8; border: 2px solid #005a8c; border-radius: 8px; padding: 8px 10px; margin-top: 7px; }
-        .nest-gen { background: #fdf0f0; border: 2px solid #e53935; border-radius: 8px; padding: 8px 10px; margin-top: 7px; }
-        .nest-label { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.76em; margin-bottom: 5px; display: block; }
+        .nest-ai  { background: #f8f9fa; border: 2.5px solid #005a8c; border-radius: 12px; padding: 10px 12px; }
+        .nest-ml  { background: #e6f6f6; border: 2px solid #00a3a6; border-radius: 10px; padding: 8px 11px; margin-top: 5px; }
+        .nest-dl  { background: #d6e9f8; border: 2px solid #005a8c; border-radius: 8px; padding: 7px 10px; margin-top: 6px; }
+        .nest-gen { background: #fdf0f0; border: 2px solid #e53935; border-radius: 8px; padding: 7px 10px; margin-top: 6px; }
+        .nest-label { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.74em; margin-bottom: 5px; display: block; }
 
         /* Fixed 3-Column Spectrum Bar (Slide 19) */
         .spectrum-bar {
@@ -198,11 +197,25 @@ format:
         .spectrum-col .spec-eq { font-family: 'Inter', sans-serif; font-weight: 600; color: #212529; margin-bottom: 3px; }
         .spectrum-col .spec-reg { font-style: italic; color: #495057; font-size: 0.94em; }
 
-        /* Dimension Progression Strip (Slide 15) */
-        .dim-strip { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 8px 0 10px 0; }
-        .dim-chip { flex: 1; background: #ffffff; border: 1.5px solid #e53935; border-radius: 6px; padding: 6px 8px; text-align: center; font-size: 0.83em; line-height: 1.2; }
-        .dim-chip strong { color: #8c1d18; display: block; font-size: 1.05em; }
-        .dim-arrow { color: #8c1d18; font-weight: 700; font-size: 1.1em; }
+        /* Slide 15: 3-Column Sequential Rows */
+        .dim-strip { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 10px; margin: 4px 0 8px 0; }
+        .dim-chip { background: #ffffff; border: 1.5px solid #e53935; border-radius: 6px; padding: 6px 10px; text-align: center; font-size: 0.88em; line-height: 1.22; }
+        .dim-chip strong { color: #8c1d18; font-size: 1.04em; }
+        .dim-arrow { color: #8c1d18; font-weight: 700; font-size: 1.2em; text-align: center; }
+        .s15-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; width: 100%; align-items: stretch; }
+        .s15-vis-card {
+          background-color: #ffffff;
+          border: 1.5px solid #ced4da;
+          border-radius: 8px;
+          padding: 6px 8px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: space-between;
+          overflow: hidden;
+          box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+        }
+        .s15-vis-cap { font-size: 0.60em; color: #495057; text-align: center; line-height: 1.22; margin-top: 4px; }
         </style>
 ---
 
@@ -248,18 +261,21 @@ format:
 :::
 
 ::: {.notes}
-- **Spoken core:** Switch browser tab (Ctrl+Tab) to Slido Present Mode so everyone watches the word cloud populate live (2–3 min max). Notice what clusters in the center—usually ChatGPT, LLMs, Gemini, chatbots, or models. Do not correct anyone yet; simply point out that this is our room's baseline mental image of AI.
-- **Callback:** Tell the audience to hold this visual in mind—we will revisit it directly in Section 1 and again at the end of Part 1.
+- **Live facilitation (2–3 min max; 30–45 sec spoken reaction):** Switch tab (Ctrl+Tab) to Slido Present Mode as words populate. React to whichever pattern emerges—do not correct anyone yet:
+  - *If ChatGPT / LLMs / chatbots dominate the center:* "Notice how fast generative chatbots pull to the middle—that makes complete sense because they are our daily interface with AI, even though they are only a tiny slice of the field."
+  - *If technical terms (ML, neural networks, models, data) appear:* "Great—we already have people thinking about algorithms and data, not just chatbots, which reflects the mix of backgrounds in the room."
+  - *If ethics / energy / risk / hype words appear:* "I am glad those surfaced right away—we will explicitly address both cognitive and material costs in Section 1."
+- **Callback:** Tell the room to keep a mental snapshot of this cloud—we will return to it directly in Section 1 and again at the end of Part 1.
 - **Bridge:** Now let me briefly explain why an ecotoxicology PhD student ended up at an AI training in Montpellier in the first place.
 :::
 
 
 ## The BioEEnViS Opportunity {.smaller}
 
-::: {.flex-row style="margin-top: 8px;"}
+::: {.flex-row style="margin-top: 6px;"}
 
 ::: {.flex-col}
-::: {.box-teal style="flex: 1; display: flex; flex-direction: column; justify-content: space-between;"}
+::: {.box-teal style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0;"}
 <div>
 **PhD Motivation: Bridging the Methodological Gap**
 
@@ -267,37 +283,38 @@ format:
 </div>
 
 <div class="img-card" style="margin-top: 6px; padding: 6px;">
-<img src="assets/images/phd_motivation.png" style="max-height: 240px; width: 100%;" alt="PhD Motivation Banner">
+<img src="assets/images/phd_motivation.png" style="max-height: 205px; width: 100%;" alt="PhD Motivation Banner">
 </div>
 :::
 :::
 
-::: {.flex-col style="flex: 0.10; align-items: center; justify-content: center;"}
+::: {.flex-col style="flex: 0.08; align-items: center; justify-content: center;"}
 <h2 style="margin: 0; color: #6c757d;">→</h2>
 :::
 
 ::: {.flex-col}
-::: {.box-grey style="flex: 1; display: flex; flex-direction: column; justify-content: space-between;"}
+::: {.box-grey style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0; font-size: 0.76em;"}
 <div>
 **The External Training Resource**
 
-- **FRB-CESAB (Montpellier, June 2026):** [**AI for Ecologists: A Toolkit**](https://ai-ecol.github.io/) — 5-day intensive course (all materials open-access).
+- **FRB-CESAB** — *Centre for the Synthesis and Analysis of Biodiversity* (*Centre de Synthèse et d'Analyse sur la Biodiversité*, French Foundation for Research on Biodiversity, Montpellier).
+- **June 2026:** [**AI for Ecologists: A Toolkit**](https://ai-ecol.github.io/) — 5-day open-access intensive course.
 </div>
 
 <div class="img-card" style="margin-top: 6px; padding: 6px;">
-<img src="assets/images/cesab_website_screenshot.png" style="max-height: 240px; width: 100%;" alt="FRB-CESAB Website">
+<img src="assets/images/cesab_website_screenshot.png" style="max-height: 195px; width: 100%;" alt="FRB-CESAB Website">
 </div>
 :::
 :::
 
 :::
 
-::: {.fragment .box-blue style="margin-top: 8px; padding: 9px 16px; font-size: 0.74em;"}
+::: {.fragment .box-blue style="margin-top: 10px; padding: 9px 16px; font-size: 0.74em; margin-bottom: 0;"}
 **Local Acknowledgment (independent of the BioEEnViS mobility grant):** Prior to Montpellier, attending [**AI4BioMed**](https://indico.engineering.univ-lyon1.fr/event/29/) in Lyon—mainly organized and promoted by **LBBE members**—introduced key terminology that made the CESAB transition much smoother.
 :::
 
 ::: {.notes}
-- **Spoken core:** Explain briefly that my thesis question differs from standard ecotoxicology AI uses like QSARs or direct toxicity prediction. Because I lacked formal AI training, I applied for an FR BioEEnViS mobility grant to attend the 5-day FRB-CESAB course in Montpellier. Click once to acknowledge AI4BioMed at Lyon 1 (led largely by LBBE colleagues), which gave me my initial vocabulary before going.
+- **Spoken core:** Explain briefly that my thesis question differs from standard ecotoxicology AI uses like QSARs or direct toxicity prediction. Because I lacked formal AI training, I applied for an FR BioEEnViS mobility grant to attend a 5-day intensive course hosted by **FRB-CESAB**—the Centre for the Synthesis and Analysis of Biodiversity under the French Foundation for Research on Biodiversity in Montpellier. Click once to acknowledge AI4BioMed at Lyon 1 (led largely by LBBE colleagues), which gave me my initial vocabulary before going.
 - **Callback:** Reinforces Slide 1's positioning—this talk comes from a domain scientist learning how to adopt AI carefully.
 - **Bridge:** Let's look at how those five days at CESAB were structured and what I actually brought back.
 :::
@@ -423,10 +440,10 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 ## AI Is an Umbrella Term — Not a Monolith {.smaller}
 **Quick Poll (Slido 2):** Which of these four diagrams correctly organises Artificial Intelligence?
 
-::: {.flex-row style="margin-top: 6px;"}
+::: {.flex-row style="margin-top: 4px; gap: 14px;"}
 
-::: {.flex-col .flex-2 style="gap: 10px;"}
-::: {.flex-row style="gap: 12px;"}
+::: {.flex-col style="flex: 3.1; gap: 8px;"}
+::: {.flex-row style="gap: 10px;"}
 <div class="taxo-card">
 <div class="taxo-header"><span class="taxo-badge">A</span><span class="taxo-label">A. Nested Algorithms</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_1_nested_algorithms.png" alt="A. Nested Algorithms"></div>
@@ -437,7 +454,7 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 </div>
 :::
 
-::: {.flex-row style="gap: 12px;"}
+::: {.flex-row style="gap: 10px;"}
 <div class="taxo-card">
 <div class="taxo-header"><span class="taxo-badge">C</span><span class="taxo-label">C. AI / Data Science / Big Data</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_3_venn_bigdata.png" alt="C. AI / Data Science / Big Data"></div>
@@ -449,14 +466,14 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 :::
 :::
 
-::: {.flex-col style="justify-content: space-between; gap: 10px;"}
-<div class="img-card" style="padding: 10px;">
-<div class="img-caption">Slido 2 — Code: #3791 5273</div>
-<img src="assets/images/slido_1_wordcloud_qr.png" style="max-height: 195px; max-width: 100%;" alt="Slido 2 QR Code">
+::: {.flex-col style="flex: 0.9; justify-content: flex-start; gap: 12px;"}
+<div class="img-card" style="padding: 8px;">
+<div class="img-caption" style="font-size: 0.66em;">Slido 2 · #3791 5273</div>
+<img src="assets/images/slido_1_wordcloud_qr.png" style="max-height: 140px; max-width: 100%;" alt="Slido 2 QR Code">
 </div>
 
-::: {.fragment .box-teal style="margin-bottom: 0; font-size: 0.76em;"}
-**Answer: All four are partial lenses.**<br>
+::: {.fragment .box-teal style="margin-bottom: 0; font-size: 0.72em; padding: 11px 13px;"}
+**Answer: All four are partial lenses.**<br><br>
 There is no single formal definition of AI—each diagram highlights a different disciplinary cut (algorithms, language, data, or math).
 :::
 :::
@@ -464,8 +481,11 @@ There is no single formal definition of AI—each diagram highlights a different
 :::
 
 ::: {.notes}
-- **Spoken core:** Switch tab to Slido Poll 2 (Multiple Choice, ~1 min). Ask participants to pick A, B, C, or D. Once votes come in, return and click to reveal the teal box: all four are partial lenses—as CESAB Day 1 emphasized, there is no single formal consensus definition of AI.
-- **Callback:** Notice how different this already looks from the single-word associations on Slide 2.
+- **Live facilitation (1–1.5 min; 30–45 sec debrief before clicking reveal):** Switch tab to Slido Poll 2 (Multiple Choice) while participants pick A, B, C, or D. React directly to the live bar chart before clicking to reveal the teal box:
+  - *If votes split across options:* "This split actually proves the point—even among scientists looking at the same diagrams, we gravitate toward different boundaries."
+  - *If one option dominates (e.g., A or D):* "Interesting—most of you picked [X], likely because it matches your own disciplinary anchor (algorithms vs. math/stats), yet notice how much each diagram leaves out."
+  - *Click to reveal:* All four are partial lenses; as CESAB Day 1 emphasized, there is no single formal consensus definition of AI.
+- **Callback:** Contrast how wide these diagrams already are compared to the chatbot-heavy words on Slide 2.
 - **Bridge:** Let's take the buzzwords we actually run into in papers and meetings and organize them cleanly.
 :::
 
@@ -477,24 +497,24 @@ In practice, researchers encounter a scattered soup of overlapping terms and too
 
 ::: {.bubble-cloud}
 <span data-id="b-reg" class="pill pill-teal">Linear &amp; Logistic Regression</span>
-<span data-id="b-gpt" class="pill pill-red">ChatGPT / Claude / Perplexity</span>
+<span data-id="b-gpt" class="pill pill-red">Large Language Models (LLMs): ChatGPT / Claude / Perplexity</span>
 <span data-id="b-sym" class="pill pill-grey">Symbolic Logic &amp; Rules</span>
-<span data-id="b-pca" class="pill pill-teal">PCA / UMAP</span>
-<span data-id="b-cnn" class="pill pill-blue">CNN &amp; RNN</span>
+<span data-id="b-pca" class="pill pill-teal">Principal Component Analysis (PCA) &amp; UMAP</span>
+<span data-id="b-cnn" class="pill pill-blue">Convolutional &amp; Recurrent Neural Networks (CNN &amp; RNN)</span>
 <span data-id="b-ds"  class="pill pill-grey">Data Science &amp; Statistics</span>
 <span data-id="b-rf"  class="pill pill-teal">Random Forest &amp; Decision Trees</span>
 <span data-id="b-rob" class="pill pill-grey">Intelligent Robots</span>
-<span data-id="b-mlp" class="pill pill-blue">Neural Networks (MLP)</span>
+<span data-id="b-mlp" class="pill pill-blue">Multi-Layer Perceptrons (MLP)</span>
 <span data-id="b-svm" class="pill pill-teal">Support Vector Machines (SVM)</span>
 <span data-id="b-kg"  class="pill pill-grey">Knowledge Representation</span>
 :::
 
-<div style="text-align: center; font-size: 0.80em; color: #495057; margin-top: 25px;">
+<div style="text-align: center; font-size: 0.80em; color: #495057; margin-top: 22px;">
 Which field contains which—and where do everyday chatbots actually sit?
 </div>
 
 ::: {.notes}
-- **Spoken core (20 sec):** When you start reading AI literature as a domain researcher, you run straight into this wall of overlapping terms—regressions, PCA, random forests, CNNs, symbolic rules, and chatbots all thrown into the same conversation.
+- **Spoken core (20 sec):** When you start reading AI literature as a domain researcher, you run straight into this wall of overlapping terms—regressions, PCA, random forests, CNNs, symbolic rules, and LLMs all thrown into the same conversation.
 - **Callback:** Connects the four messy Venn diagrams on Slide 8 to the concrete tools researchers encounter.
 - **Bridge:** Let's sort these pills into their actual nested structure.
 :::
@@ -506,19 +526,19 @@ Organizing the umbrella into parallel domains and nested subsets:
 ::: {.nest-ai style="margin-top: 4px;"}
 <span class="nest-label" style="color: #005a8c;">ARTIFICIAL INTELLIGENCE (Umbrella Discipline)</span>
 
-::: {.flex-row style="gap: 14px;"}
+::: {.flex-row style="gap: 12px;"}
 
 ::: {.flex-col}
-::: {.box-grey style="height: 100%; margin-bottom: 0;"}
+::: {.box-grey style="height: 100%; margin-bottom: 0; padding: 10px 13px;"}
 <span class="nest-label" style="color: #495057;">Symbolic AI, Reasoning &amp; Embodied Systems</span>
-<div style="display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px;">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 5px;">
 <span data-id="b-sym" class="pill pill-grey">Symbolic Logic &amp; Rules</span>
 <span data-id="b-kg"  class="pill pill-grey">Knowledge Representation</span>
 <span data-id="b-rob" class="pill pill-grey">Intelligent Robots</span>
 </div>
-<p style="font-size: 0.72em; margin-top: 9px;">Explicit rules, ontologies, and constraint solving (e.g., protected-area design in CESAB Day 5).</p>
+<p style="font-size: 0.70em; margin-top: 8px;">Explicit rules, ontologies, and constraint solving (e.g., protected-area design in CESAB Day 5).</p>
 
-<div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed #adb5bd;">
+<div style="margin-top: 8px; padding-top: 7px; border-top: 1px dashed #adb5bd;">
 <span class="nest-label" style="color: #495057;">Overlapping Quantitative Pillar</span>
 <span data-id="b-ds" class="pill pill-grey">Data Science &amp; Statistics</span>
 </div>
@@ -528,23 +548,23 @@ Organizing the umbrella into parallel domains and nested subsets:
 ::: {.flex-col .flex-2}
 ::: {.nest-ml}
 <span class="nest-label" style="color: #006f7a;">MACHINE LEARNING (Automated Learning from Data)</span>
-<div style="display: flex; flex-wrap: wrap; gap: 7px;">
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
 <span data-id="b-reg" class="pill pill-teal">Linear &amp; Logistic Regression</span>
-<span data-id="b-pca" class="pill pill-teal">PCA / UMAP</span>
+<span data-id="b-pca" class="pill pill-teal">Principal Component Analysis (PCA) &amp; UMAP</span>
 <span data-id="b-svm" class="pill pill-teal">Support Vector Machines (SVM)</span>
 <span data-id="b-rf"  class="pill pill-teal">Random Forest &amp; Decision Trees</span>
 </div>
 
 ::: {.nest-dl}
 <span class="nest-label" style="color: #005a8c;">DEEP LEARNING (Multi-Layer Neural Networks)</span>
-<div style="display: flex; flex-wrap: wrap; gap: 7px;">
-<span data-id="b-mlp" class="pill pill-blue">Neural Networks (MLP)</span>
-<span data-id="b-cnn" class="pill pill-blue">CNN &amp; RNN</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
+<span data-id="b-mlp" class="pill pill-blue">Multi-Layer Perceptrons (MLP)</span>
+<span data-id="b-cnn" class="pill pill-blue">Convolutional &amp; Recurrent Neural Networks (CNN &amp; RNN)</span>
 </div>
 
 ::: {.nest-gen}
 <span class="nest-label" style="color: #8c1d18;">GENERATIVE AI &amp; LLMs (A small, highly visible subset)</span>
-<span data-id="b-gpt" class="pill pill-red">ChatGPT / Claude / Perplexity</span>
+<span data-id="b-gpt" class="pill pill-red">Large Language Models (LLMs): ChatGPT / Claude / Perplexity</span>
 :::
 :::
 :::
@@ -553,7 +573,7 @@ Organizing the umbrella into parallel domains and nested subsets:
 :::
 :::
 
-<div style="font-size: 0.64em; margin-top: 7px; color: #495057;">
+<div style="font-size: 0.63em; margin-top: 6px; color: #495057;">
 **Standard reference taxonomy:** The [OECD Framework for the Classification of AI Systems](https://oecd.ai/en/classification) classifies systems by model type (*symbolic, statistical, or hybrid*), learning paradigm, and transparency.
 </div>
 
@@ -565,16 +585,16 @@ Organizing the umbrella into parallel domains and nested subsets:
 
 
 ## My Initial Misconception &amp; The Bio-Inspired Paradox {.smaller}
-*When I started learning ML, I assumed neural networks worked like my brain processing thoughts.*
+*A brief synthesis of recent literature to raise awareness (not an exhaustive cognitive-neuroscience review).*
 
-<div style="text-align: center; font-size: 0.78em; font-weight: 600; color: #005a8c; margin-bottom: 8px;">
-Inspired by biology — <u>not</u> biologically grounded <em>(like a movie "based on true events")</em>
+<div style="text-align: center; font-size: 0.76em; font-weight: 600; color: #005a8c; margin-bottom: 6px;">
+My initial misconception: assuming neural networks work like our brain — they are inspired by biology, <u>not</u> biologically grounded <em>(like a movie "based on true events")</em>.
 </div>
 
 ::: {.flex-row style="margin-top: 4px;"}
 
 ::: {.flex-col .fragment fragment-index="1"}
-::: {.box-grey style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0;"}
+::: {.box-grey style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0; padding: 11px 15px;"}
 <div>
 **Biological Brain**
 
@@ -583,16 +603,16 @@ Inspired by biology — <u>not</u> biologically grounded <em>(like a movie "base
 - Learns flexibly and generalizes from few exposures.
 </div>
 
-<div class="plot-placeholder" style="margin-top: 8px; min-height: 155px;">
+<div class="plot-placeholder" style="margin-top: 6px; min-height: 140px;">
 **[IMAGE: Biological Brain / Synaptic Network]**<br>
 Save file as: <code>assets/images/bio_brain_network.png</code>
-<!-- ![](assets/images/bio_brain_network.png){style="max-height: 145px; object-fit: contain;"} -->
+<!-- ![](assets/images/bio_brain_network.png){style="max-height: 132px; object-fit: contain;"} -->
 </div>
 :::
 :::
 
 ::: {.flex-col .fragment fragment-index="2"}
-::: {.box-teal style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0;"}
+::: {.box-teal style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0; padding: 11px 15px;"}
 <div>
 **Artificial Neural Networks**
 
@@ -601,17 +621,17 @@ Save file as: <code>assets/images/bio_brain_network.png</code>
 - Requires massive datasets and computational energy.
 </div>
 
-<div class="plot-placeholder" style="margin-top: 8px; min-height: 155px;">
+<div class="plot-placeholder" style="margin-top: 6px; min-height: 140px;">
 **[IMAGE: Artificial Neural Network / Perceptron Layers]**<br>
 Save file as: <code>assets/images/ann_perceptron_layers.png</code>
-<!-- ![](assets/images/ann_perceptron_layers.png){style="max-height: 145px; object-fit: contain;"} -->
+<!-- ![](assets/images/ann_perceptron_layers.png){style="max-height: 132px; object-fit: contain;"} -->
 </div>
 :::
 :::
 
 :::
 
-::: {.fragment fragment-index="3" .box-red style="margin-top: 10px; text-align: center; margin-bottom: 4px;"}
+::: {.fragment fragment-index="3" .box-red style="margin-top: 8px; text-align: center; margin-bottom: 4px; padding: 10px 15px;"}
 **The Paradox:** Tools loosely inspired by human cognition are increasingly used in ways that **short-circuit the very biological process our brains need to learn**.
 :::
 
@@ -620,6 +640,7 @@ Conceptual inspiration: A. Andalman ([The Deep View, 2025](https://www.youtube.c
 :::
 
 ::: {.notes}
+- **Framing note (keep concise & non-dogmatic):** Flag clearly that Slides 11 and 12 are a brief synthesis of recent literature meant to raise awareness, not an exhaustive cognitive-neuroscience review.
 - **Spoken core (3 clicks):**
   - *Initial state:* Open honestly with my own misconception—coming from biology, I initially assumed artificial neural networks processed thoughts the way our brain does. In reality, ANNs are inspired by biology rather than biologically grounded, much like a movie "based on true events."
   - *Click 1 (Biological Brain):* Our brain runs on ~20 W with slow ionic spikes, diverse chemical neurotransmitters, and local synaptic plasticity, yet learns flexibly from just a few exposures.
@@ -631,10 +652,11 @@ Conceptual inspiration: A. Andalman ([The Deep View, 2025](https://www.youtube.c
 
 
 ## Insight 1b: Cognitive Bypassing &amp; Expertise {.smaller}
+*A brief synthesis of recent literature to raise awareness on GenAI usage (not an exhaustive cognitive-science review).*
 
 ```{=html}
-<div class="r-stack" style="width: 100%; margin: 4px 0 8px 0;">
-<svg viewBox="0 0 1160 210" style="width: 100%; height: 210px; display: block;">
+<div class="r-stack" style="width: 100%; margin: 2px 0 6px 0;">
+<svg viewBox="0 0 1160 210" style="width: 100%; height: 182px; display: block;">
   <rect x="10" y="10" width="235" height="74" rx="8" fill="#f1f3f5" stroke="#6c757d" stroke-width="2.2"/>
   <text x="127" y="42" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700" fill="#212529">Raw Information</text>
   <text x="127" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#495057">Papers · Data · Code</text>
@@ -642,7 +664,7 @@ Conceptual inspiration: A. Andalman ([The Deep View, 2025](https://www.youtube.c
   <text x="997" y="42" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700" fill="#004d50">Durable Expertise</text>
   <text x="997" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#004d50">&amp; Critical Audit Capacity</text>
 </svg>
-<svg class="fragment" data-fragment-index="1" viewBox="0 0 1160 210" style="width: 100%; height: 210px; display: block;">
+<svg class="fragment" data-fragment-index="1" viewBox="0 0 1160 210" style="width: 100%; height: 182px; display: block;">
   <defs>
     <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#00a3a6"/>
@@ -654,7 +676,7 @@ Conceptual inspiration: A. Andalman ([The Deep View, 2025](https://www.youtube.c
   <text x="544" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#004d50">Cognitive Friction &amp; Schema Building</text>
   <line x1="767" y1="47" x2="834" y2="47" stroke="#00a3a6" stroke-width="3.5" marker-end="url(#arrow-teal)"/>
 </svg>
-<svg class="fragment" data-fragment-index="2" viewBox="0 0 1160 210" style="width: 100%; height: 210px; display: block;">
+<svg class="fragment" data-fragment-index="2" viewBox="0 0 1160 210" style="width: 100%; height: 182px; display: block;">
   <defs>
     <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#e53935"/>
@@ -668,47 +690,45 @@ Conceptual inspiration: A. Andalman ([The Deep View, 2025](https://www.youtube.c
   <text x="997" y="181" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#8c1d18">&amp; Cognitive Debt</text>
 </svg>
 </div>
+
+<div style="display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; width: 100%; align-items: stretch; margin-top: 2px;">
+<div style="min-width: 0; overflow: hidden; display: flex; flex-direction: column;">
+<div class="r-stack" style="display: grid; width: 100%; max-width: 100%; height: 100%; min-width: 0; align-items: stretch; justify-items: stretch;">
+<div class="fragment fade-in-then-out box-grey" data-fragment-index="3" style="grid-area: 1 / 1; width: 100%; max-width: 100%; box-sizing: border-box; font-size: 0.72em; padding: 10px 14px; margin: 0; border-left-color: #e53935; text-align: left;">
+<p style="margin: 0 0 6px 0;"><strong>Empirical Evidence: Why Bypassing Hurts</strong></p>
+<ul style="margin: 0; padding-left: 18px;">
+<li style="margin-bottom: 4px;"><strong>Barcaui (2025, RCT):</strong> Lower knowledge retention when using ChatGPT as a cognitive crutch.</li>
+<li style="margin-bottom: 4px;"><strong>Gerlich (2025):</strong> Higher cognitive offloading linked to reduced critical thinking.</li>
+<li style="margin-bottom: 0;"><strong>Kosmyna et al. (2025, <em>arXiv preprint</em>):</strong> Reduced EEG neural connectivity and accumulated cognitive debt.</li>
+</ul>
+<!-- <img src="assets/images/empirical_cognitive_debt.png" style="max-height: 140px; width: 100%; object-fit: contain;" alt="Empirical Cognitive Debt"> -->
+</div>
+<div class="fragment fade-in box-blue" data-fragment-index="4" style="grid-area: 1 / 1; width: 100%; max-width: 100%; box-sizing: border-box; font-size: 0.72em; padding: 10px 14px; margin: 0; text-align: left;">
+<p style="margin: 0 0 6px 0;"><strong>How LLMs Actually Operate</strong></p>
+<ul style="margin: 0; padding-left: 18px;">
+<li style="margin-bottom: 5px;">LLMs are <strong>probabilistic next-token generators</strong> optimized for fluency—not truth-verification engines.</li>
+<li style="margin-bottom: 0;">Externalizing core analysis risks <em>cognitive proletarianization</em> (Stiegler, 2010): fluent outputs mask weak epistemic grounding and erode critical audit skills.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="fragment" data-fragment-index="3" style="min-width: 0; display: flex; flex-direction: column; gap: 8px; justify-content: space-between;">
+<div class="box-teal" style="margin: 0; padding: 10px 14px; font-size: 0.72em; flex: 1; display: flex; align-items: center;">
+<div><strong>High Domain Background (Your Field):</strong> You form concrete hypotheses &rarr; write precise prompts &rarr; <strong>audit and catch errors</strong>.</div>
+</div>
+<div class="box-red" style="margin: 0; padding: 10px 14px; font-size: 0.72em; flex: 1; display: flex; align-items: center;">
+<div><strong>Low Domain Background (Unfamiliar Field):</strong> Unclear what to ask &rarr; vague prompts &rarr; <strong>plausible errors go undetected</strong>.</div>
+</div>
+</div>
+</div>
 ```
-
-::: {.flex-row style="margin-top: 2px; gap: 16px;"}
-
-::: {.flex-col}
-::: {.r-stack style="width: 100%; height: 100%; align-items: stretch; justify-items: stretch;"}
-::: {.fragment .fade-in-then-out fragment-index="3" .box-grey style="width: 100%; height: 100%; margin: 0; font-size: 0.74em; border-left-color: #e53935;"}
-**Empirical Evidence: Why Bypassing Hurts**
-
-- **Barcaui (2025, RCT):** Lower knowledge retention when using ChatGPT as a cognitive crutch.
-- **Gerlich (2025):** Higher cognitive offloading linked to reduced critical thinking.
-- **Kosmyna et al. (2025, *arXiv preprint*):** Reduced EEG neural connectivity and accumulated cognitive debt.
-<!-- ![](assets/images/empirical_cognitive_debt.png){style="max-height: 155px; width: 100%; object-fit: contain;"} -->
-:::
-
-::: {.fragment .fade-in fragment-index="4" .box-blue style="width: 100%; height: 100%; margin: 0; font-size: 0.75em;"}
-**How LLMs Actually Operate**
-
-- LLMs are **probabilistic next-token generators** optimized for fluency—not truth-verification engines.
-- Externalizing core analysis risks *cognitive proletarianization* (Stiegler, 2010): fluent outputs mask weak epistemic grounding and erode critical audit skills.
-:::
-:::
-:::
-
-::: {.flex-col .fragment fragment-index="3" style="gap: 8px;"}
-::: {.box-teal style="margin-bottom: 0; padding: 10px 14px; font-size: 0.75em;"}
-**High Domain Background (Your Field):** You form concrete hypotheses $\rightarrow$ write precise prompts $\rightarrow$ **audit and catch errors**.
-:::
-
-::: {.box-red style="margin-bottom: 0; padding: 10px 14px; font-size: 0.75em;"}
-**Low Domain Background (Unfamiliar Field):** Unclear what to ask $\rightarrow$ vague prompts $\rightarrow$ **plausible errors go undetected**.
-:::
-:::
-
-:::
 
 ::: {.ref-footer}
 Stiegler (2010) *For a New Critique of Political Economy* · Messeri &amp; Crockett (2024) *Nature* [10.1038/s41586-024-07146-0](https://doi.org/10.1038/s41586-024-07146-0) · Barcaui (2025) *SSHO* [10.1016/j.ssaho.2025.102287](https://doi.org/10.1016/j.ssaho.2025.102287) · Gerlich (2025) *Societies* [10.3390/soc15010006](https://doi.org/10.3390/soc15010006) · Kosmyna et al. (2025) [*arXiv:2506.08872* (preprint)](https://arxiv.org/abs/2506.08872) · Diagram adapted from [J. Sung (2025)](https://www.youtube.com/watch?v=6sJ50Ybp44I)
 :::
 
 ::: {.notes}
+- **Framing note (keep concise & non-dogmatic):** Reiterate briefly that this is a curated awareness synthesis from recent empirical studies—not a ban or an exhaustive cognitive-science lecture.
 - **Spoken core (4 clicks):**
   - *Initial state:* Point to the gap between Raw Information and Durable Expertise: "To move from raw papers, data, and code to genuine expertise, one critical step is required..."
   - *Click 1 (Teal Effortful Processing):* That step is effortful processing—cognitive friction and schema building. Struggle is not a bug in learning; it is the mechanism.
@@ -771,56 +791,98 @@ Alpine et al. (2026) *npj Clim. Action* 5, 71 [10.1038/s44168-026-00411-0](https
 ## When Does a Research Problem Need AI? {.smaller}
 *Scenario:* Monitoring **100 river sites** to explain or predict **species richness** across temperature, water chemistry, pollutants, and community variables.
 
-::: {.flex-row style="margin-top: 8px;"}
-
-::: {.flex-col}
-::: {.box-grey}
-**What Is a "Dimension"?**
-
-- **In Ecology / Env. Science:** Usually 3D physical space $(x, y, z)$ + time.
-- **In Data Science / ML:** **Every measured river variable is an axis ($d$).** Recording 50 chemistry, land-use, and species variables places each river site in a 50-dimensional space.
-:::
-
-::: {.fragment fragment-index="1" .box-red style="margin-bottom: 0;"}
-**Scaling the River Study ($n = 100$ sites)**
-
+::: {.box-red style="padding: 9px 14px; margin-bottom: 10px; font-size: 0.76em;"}
 <div class="dim-strip">
-  <div class="dim-chip"><strong>1D</strong>Temp</div>
-  <div class="dim-arrow">→</div>
-  <div class="dim-chip"><strong>3D</strong>+ pH, O<sub>2</sub></div>
-  <div class="dim-arrow">→</div>
-  <div class="dim-chip"><strong>50D</strong>+ Chemicals, Land Use &amp; Species</div>
+<div class="dim-chip"><strong>1D</strong> (Temp)</div>
+<div class="dim-arrow">&rarr;</div>
+<div class="dim-chip"><strong>3D</strong> (+ pH, O<sub>2</sub>)</div>
+<div class="dim-arrow">&rarr;</div>
+<div class="dim-chip"><strong>50D</strong> (+ Chemicals, Land Use &amp; Species)</div>
+</div>
+As variables accumulate across the same <strong>100 sites</strong>, predictors begin to interact non-linearly, data space becomes exponentially sparse, and classical models run out of degrees of freedom.
+:::
+
+```{=html}
+<div class="fragment s15-grid" data-fragment-index="1" style="margin-bottom: 10px;">
+<div class="s15-vis-card">
+<svg viewBox="0 0 300 135" style="width: 100%; height: 135px; display: block;">
+  <line x1="40" y1="15" x2="40" y2="108" stroke="#495057" stroke-width="1.6"/>
+  <line x1="40" y1="108" x2="282" y2="108" stroke="#495057" stroke-width="1.6"/>
+  <line x1="40" y1="45" x2="282" y2="45" stroke="#dee2e6" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <line x1="40" y1="77" x2="282" y2="77" stroke="#dee2e6" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <polygon points="52,22 272,84 272,100 52,40" fill="#00a3a6" fill-opacity="0.16"/>
+  <line x1="52" y1="31" x2="272" y2="92" stroke="#005a8c" stroke-width="2.6"/>
+  <circle cx="62" cy="30" r="3.6" fill="#00a3a6"/>
+  <circle cx="78" cy="43" r="3.6" fill="#00a3a6"/>
+  <circle cx="96" cy="37" r="3.6" fill="#00a3a6"/>
+  <circle cx="114" cy="54" r="3.6" fill="#00a3a6"/>
+  <circle cx="132" cy="47" r="3.6" fill="#00a3a6"/>
+  <circle cx="150" cy="63" r="3.6" fill="#00a3a6"/>
+  <circle cx="168" cy="58" r="3.6" fill="#00a3a6"/>
+  <circle cx="186" cy="74" r="3.6" fill="#00a3a6"/>
+  <circle cx="204" cy="68" r="3.6" fill="#00a3a6"/>
+  <circle cx="222" cy="83" r="3.6" fill="#00a3a6"/>
+  <circle cx="242" cy="79" r="3.6" fill="#00a3a6"/>
+  <circle cx="262" cy="94" r="3.6" fill="#00a3a6"/>
+  <text x="161" y="128" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#212529">Temperature (°C)</text>
+  <text x="15" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#212529" transform="rotate(-90 15 62)">Species Richness</text>
+</svg>
+<div class="s15-vis-cap"><strong>1D:</strong> Clear linear trend; few parameters to estimate.</div>
+</div>
+<div class="s15-vis-card">
+<svg viewBox="0 0 300 135" style="width: 100%; height: 135px; display: block;">
+  <line x1="132" y1="106" x2="132" y2="16" stroke="#495057" stroke-width="1.5"/>
+  <line x1="132" y1="106" x2="262" y2="86" stroke="#495057" stroke-width="1.5"/>
+  <line x1="132" y1="106" x2="36" y2="82" stroke="#495057" stroke-width="1.5"/>
+  <path d="M 62 72 Q 145 48 232 62 Q 195 36 142 30 Q 92 38 62 72 Z" fill="#00a3a6" fill-opacity="0.22" stroke="#005a8c" stroke-width="1.8"/>
+  <path d="M 96 54 Q 148 44 202 49" fill="none" stroke="#005a8c" stroke-width="1" stroke-dasharray="3 2"/>
+  <path d="M 114 37 Q 134 55 154 64" fill="none" stroke="#005a8c" stroke-width="1" stroke-dasharray="3 2"/>
+  <line x1="88" y1="64" x2="88" y2="84" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
+  <line x1="126" y1="45" x2="126" y2="75" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
+  <line x1="176" y1="48" x2="176" y2="78" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
+  <line x1="212" y1="58" x2="212" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="88" cy="64" r="3.5" fill="#005a8c"/>
+  <circle cx="110" cy="52" r="3.5" fill="#00a3a6"/>
+  <circle cx="126" cy="45" r="3.5" fill="#005a8c"/>
+  <circle cx="154" cy="39" r="3.5" fill="#00a3a6"/>
+  <circle cx="176" cy="48" r="3.5" fill="#005a8c"/>
+  <circle cx="196" cy="44" r="3.5" fill="#00a3a6"/>
+  <circle cx="212" cy="58" r="3.5" fill="#005a8c"/>
+  <circle cx="146" cy="61" r="3.5" fill="#e53935"/>
+  <text x="132" y="12" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#212529">O<tspan dy="2" font-size="8.5">2</tspan></text>
+  <text x="274" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#212529">Temp</text>
+  <text x="24" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#212529">pH</text>
+</svg>
+<div class="s15-vis-cap"><strong>3D:</strong> Gently curved surface across interacting variables.</div>
+</div>
+<div class="s15-vis-card">
+<img src="assets/images/cesab_manifold_swissroll.png" style="max-height: 135px; max-width: 100%; object-fit: contain; margin: 0;" alt="CESAB Swiss Roll Manifold">
+<div class="s15-vis-cap"><strong>50D:</strong> Curved manifold geometry where straight-line Euclidean distances fail.</div>
+</div>
 </div>
 
-Keeping $n = 100$ sites fixed while adding axes makes the space exponentially sparse: straight-line Euclidean distances flatten, nearest neighbors stop being truly similar, and classical models run out of degrees of freedom.
-:::
-:::
-
-::: {.flex-col}
-::: {.fragment fragment-index="1" .img-card style="padding: 8px 10px;"}
-<img src="assets/images/cesab_manifold_swissroll.png" style="max-height: 205px; width: 100%; object-fit: contain;" alt="CESAB Swiss Roll Manifold">
-<div style="font-size: 0.62em; color: #495057; margin-top: 5px; line-height: 1.25;">
-<em>In high $d$, sites often lie on a curved lower-dimensional manifold; straight-line Euclidean distances (white lines) fail to identify truly similar sites.</em>
+<div class="fragment s15-grid" data-fragment-index="2">
+<div class="box-teal" style="margin: 0; padding: 9px 12px; font-size: 0.73em;">
+<strong>The Methodological Filter · Stage 1 (1D–3D)</strong><br>
+Exhaust classical statistics first (Correlation, GLMs).
 </div>
-:::
-
-::: {.fragment fragment-index="2" .box-teal style="margin-top: 10px; margin-bottom: 0; font-size: 0.76em;"}
-**The Methodological Filter — Matching the Toolkit to the River Study**
-
-1. **Stage 1 (1D–3D, known mechanism):** Exhaust classical statistics first (Correlation, GLMs).
-2. **Stage 2 (50D non-linear tabular data):** Dimensionality reduction (PCA/UMAP) + **Machine Learning** *(where my PhD fits)*.
-3. **Stage 3 (Adding satellite imagery/audio or strict sampling constraints):** **Deep Learning** or **Symbolic AI**.
-:::
-:::
-
-:::
+<div class="box-teal" style="margin: 0; padding: 9px 12px; font-size: 0.73em;">
+<strong>Stage 2 (50D non-linear tabular)</strong><br>
+Dimensionality reduction (PCA/UMAP) + <strong>Machine Learning</strong> <em>(where my PhD fits)</em>.
+</div>
+<div class="box-teal" style="margin: 0; padding: 9px 12px; font-size: 0.73em;">
+<strong>Stage 3 (Imagery, audio, or strict constraints)</strong><br>
+<strong>Deep Learning</strong> or <strong>Symbolic AI</strong>.
+</div>
+</div>
+```
 
 ::: {.notes}
 - **Spoken core (2 clicks):**
-  - *Initial state:* Anchor the room on one concrete running example—100 river sites where our target is **species richness**—and clarify the word "dimension" (3D space + time in ecology vs. one axis per measured variable in data science).
-  - *Click 1 (Scaling 1D→50D + Swiss Roll visual):* As we expand the same 100 sites from temperature alone to 50 chemical, land-use, and species variables, the space becomes exponentially empty. Point to the Swiss Roll: sites that look close along a straight-line white chord are actually far apart along the true ecological manifold.
-  - *Click 2 (Methodological Filter):* Walk through the 3 stages spanning the full AI umbrella—Stage 1 stays in classical stats, Stage 2 motivates tabular ML (explicitly flagging that my PhD sits here), and Stage 3 justifies Deep Learning or Symbolic AI.
-- **Callback:** Connects directly to Slide 12's expertise thought experiment—domain framing comes first, then this filter checks whether AI is warranted.
+  - *Initial state (Row 1):* Anchor the room on one concrete running example—100 river sites predicting **species richness**. Walk across the top progression (`1D` $\rightarrow$ `3D` $\rightarrow$ `50D`): as variables accumulate across the same 100 sites, predictors interact non-linearly, data space gets sparse, and classical models run out of degrees of freedom.
+  - *Click 1 (Row 2 — 3 aligned visuals):* Compare left to right: in 1D, a straight line summarizes Temperature vs. Richness cleanly; in 3D (`Temp`, `pH`, `O₂`), a gently curved response surface still captures interactions; by 50D, sites sit on a curved lower-dimensional manifold (Swiss Roll) where naive straight-line Euclidean distances misidentify truly similar sites.
+  - *Click 2 (Row 3 — The Methodological Filter):* Match each regime directly to the right branch of the AI umbrella—Stage 1 stays in classical stats, Stage 2 justifies tabular ML (explicitly flagging where my PhD sits), and Stage 3 justifies Deep Learning or Symbolic AI.
+- **Callback:** Links back to Slide 12's expertise thought experiment—domain framing comes first, then this filter checks whether AI is warranted.
 - **Bridge:** Now suppose our river study genuinely hits Stage 2 (50 variables, non-linear thresholds). What actually changes under the hood when we step into Machine Learning?
 :::
 
@@ -830,60 +892,60 @@ Keeping $n = 100$ sites fixed while adding axes makes the space exponentially sp
 
 ::: {.flex-row style="margin-top: 6px;"}
 ::: {.flex-col}
-::: {.box-grey style="height: 100%; margin-bottom: 0;"}
-**Stage 1: Classical Baseline**
+::: {.box-grey style="height: 100%; margin-bottom: 0; padding: 10px 14px; font-size: 0.76em;"}
+**Stage 1: Classical Baseline (Limited number of variables)**
 
 $$\text{Richness} = a \cdot \text{Temp} + b + \varepsilon$$
 
-1–3 predictors, solved analytically via OLS/GLM; slope $a$ carries a **direct biological meaning**.
+1–3 predictors, solved analytically via OLS/GLM; slope $a$ carries a **closer biological meaning**.
 :::
 :::
 
-::: {.flex-col style="flex: 0.08; align-items: center; justify-content: center;"}
+::: {.flex-col style="flex: 0.06; align-items: center; justify-content: center;"}
 <h3 style="margin: 0; color: #6c757d;">→</h3>
 :::
 
 ::: {.flex-col .flex-2}
-::: {.fragment fragment-index="1" .box-teal style="height: 100%; margin-bottom: 0;"}
+::: {.fragment fragment-index="1" .box-teal style="height: 100%; margin-bottom: 0; padding: 10px 14px; font-size: 0.74em;"}
 **Stage 2: Same Study Framed as Machine Learning**
 
-$$\text{Richness} \sim f(\text{50 chemical, climate \& land-use features})$$
+$$\text{Richness} \sim f(\text{50 chemical, climate, and land-use features})$$
 
-Framed via **3 ML building blocks**: **(1) Model** (algorithm), **(2) Loss Function** (MSE for continuous richness; Cross-Entropy if classifying ecological status), and **(3) Solver** (iterative optimization, e.g., gradient descent).
-
-As non-linearity or complexity grows, step deliberately along the toolkit $\rightarrow$ **Trees $\rightarrow$ Random Forests $\rightarrow$ SVMs $\rightarrow$ Neural Nets**.
+- **Model:** The algorithm mapping input features to predictions (stepping along Trees $\rightarrow$ Random Forests $\rightarrow$ SVMs $\rightarrow$ Neural Nets as needed).
+- **Loss Function:** Quantifies prediction error to guide learning (e.g., MSE for continuous richness; Cross-Entropy for ecological status classes).
+- **Solver:** Iterative optimization procedure that adjusts weights to minimize the loss (e.g., gradient descent).
 :::
 :::
 :::
 
-<table style="width: 100%; font-size: 0.72em; border-collapse: collapse; background: #ffffff; border-radius: 6px; overflow: hidden; margin-top: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-  <tr style="background: #005a8c; color: #ffffff;">
-    <th style="padding: 6px 14px; text-align: left; width: 50%;">Classical Statistics Dictionary</th>
-    <th style="padding: 6px 14px; text-align: left; width: 50%;">Machine Learning Dictionary</th>
-  </tr>
-  <tr style="border-bottom: 1px solid #dee2e6;">
-    <td style="padding: 6px 14px;">Covariates / Explanatory variables (<i>X</i>)</td>
-    <td style="padding: 6px 14px; color: #005a8c; font-weight: 600;">Features / Inputs</td>
-  </tr>
-  <tr style="border-bottom: 1px solid #dee2e6;">
-    <td style="padding: 6px 14px;">Response variable (<i>Y</i>) &amp; Residuals</td>
-    <td style="padding: 6px 14px; color: #005a8c; font-weight: 600;">Target / Label &amp; Loss Function</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 14px;">Mechanistic / Biological parameters</td>
-    <td style="padding: 6px 14px; color: #005a8c; font-weight: 600;">Weights / Hyperparameters</td>
-  </tr>
+<table style="width: 100%; font-size: 0.70em; border-collapse: collapse; background: #ffffff; border-radius: 6px; overflow: hidden; margin-top: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<tr style="background: #005a8c; color: #ffffff;">
+  <th style="padding: 5px 14px; text-align: left; width: 50%;">Classical Statistics Dictionary</th>
+  <th style="padding: 5px 14px; text-align: left; width: 50%;">Machine Learning Dictionary</th>
+</tr>
+<tr style="border-bottom: 1px solid #dee2e6;">
+  <td style="padding: 5px 14px;">Covariates / Explanatory variables (<i>X</i>)</td>
+  <td style="padding: 5px 14px; color: #005a8c; font-weight: 600;">Features / Inputs</td>
+</tr>
+<tr style="border-bottom: 1px solid #dee2e6;">
+  <td style="padding: 5px 14px;">Response variable (<i>Y</i>) &amp; Residuals</td>
+  <td style="padding: 5px 14px; color: #005a8c; font-weight: 600;">Target / Label &amp; Loss Function</td>
+</tr>
+<tr>
+  <td style="padding: 5px 14px;">Mechanistic / Biological parameters</td>
+  <td style="padding: 5px 14px; color: #005a8c; font-weight: 600;">Weights / Hyperparameters</td>
+</tr>
 </table>
 
-::: {.fragment fragment-index="2" .box-red style="margin-top: 10px; margin-bottom: 0; text-align: center; font-size: 0.78em;"}
+::: {.fragment fragment-index="2" .box-red style="margin-top: 8px; margin-bottom: 0; padding: 9px 14px; text-align: center; font-size: 0.76em;"}
 **Key difference:** ML weights optimize prediction and rarely carry direct biological meaning. Exhaust classical exploratory statistics first before scaling up.
 :::
 
 ::: {.notes}
 - **Spoken core (2 clicks):**
-  - *Initial state:* Stay on the same 100-river-site richness study. In Stage 1 (1–3 predictors), OLS/GLM gives an exact analytical solution and a biologically interpretable slope $a$. Walk briefly down the left-to-right translation dictionary below so biostatistics users recognize the parallel terms.
-  - *Click 1 (Stage 2 ML framing):* At 50 non-linear features, ML is not magic—it simply reformulates the same richness target into three components: Model, Loss Function (MSE for continuous richness, Cross-Entropy for ecological status classes), and Solver, stepping deliberately along the toolkit as needed.
-  - *Click 2 (Red key difference bar):* Highlight the core scientific caveat—unlike slope $a$, ML weights optimize prediction and rarely have direct biological meaning, which is why exhausting classical EDA comes first.
+  - *Initial state:* Stay on the same 100-river-site richness study. In Stage 1 (limited number of variables), OLS/GLM gives an analytical solution and a slope $a$ with a closer biological meaning. Walk briefly down the left-to-right translation dictionary below so biostatistics users recognize the parallel terms.
+  - *Click 1 (Stage 2 ML framing):* At 50 non-linear features, ML is not magic—it breaks the problem into three explicit components: the **Model** (mapping features to predictions), the **Loss Function** (measuring error—MSE for continuous richness, Cross-Entropy for status classes), and the **Solver** (iteratively updating weights to minimize that loss).
+  - *Click 2 (Red key difference bar):* Highlight the core scientific caveat—unlike slope $a$, ML weights optimize prediction and rarely carry direct biological meaning, which is why exhausting classical EDA comes first.
 - **Callback:** Directly continues the river scenario from Slide 15 and maps onto the toolkit hierarchy from Slide 10.
 - **Bridge:** Now let's pause for two minutes and apply this exact framing to a research question from your own work.
 :::
@@ -916,9 +978,12 @@ In **Slido 3** (Code: <code>#3791 5273</code>), write a short 1-line formulation
 :::
 
 ::: {.notes}
-- **Spoken core:** Switch tab to Slido Poll 3 (Open Text, ~2–3 min). Pick 2 or 3 live submissions from the room and quickly check: is $Y$ continuous or categorical? Is $d$ genuinely high? And look closely at item #3—did the researcher prioritize inference or prediction?
-- **Callback:** Operationalizes the CESAB autonomy objective (Slide 5) and the river-study framing from Slides 15–16 directly on the audience's own work.
-- **Bridge:** That third choice—mechanistic inference versus predictive accuracy—takes us straight into Section 3.
+- **Live facilitation (2–3 min; 45–60 sec structured debrief on 2 submissions):** Switch tab to Slido Poll 3 (Open Text). Pick **two contrasting audience submissions** and run the exact same 3-question check live out loud:
+  1. **Target type ($Y$):** "Is $Y$ continuous or categorical? That immediately tells us whether we are doing regression (e.g., MSE) or classification (e.g., Cross-Entropy)."
+  2. **True dimensionality ($d$ vs. $n$):** "How many predictors do we actually have compared to sample size? If $d$ is small and linear, classical stats win; if $d$ is high and non-linear, ML starts to earn its place."
+  3. **Priority (Inference vs. Prediction):** "Look at what the author prioritized—explaining mechanism or maximizing prediction? That single choice determines where we sit on the modelling spectrum."
+- **Callback:** Operationalizes the CESAB autonomy objective (Slide 5) and the river-study framing (Slides 15–16) on the room's own research.
+- **Bridge:** That third question—mechanistic inference versus predictive accuracy—takes us straight into Section 3.
 :::
 
 
@@ -1032,7 +1097,10 @@ Breiman, L. (2001). Statistical modeling: The two cultures. *Statistical Science
 :::
 
 ::: {.notes}
-- **Spoken core:** Switch briefly back to the Slido 1 Word Cloud tab to close the narrative arc—compare our initial associations with the wider toolkit (1a) and guardrails (1b) we just covered. Click to preview Part 2 at 10:45: show explicitly how Slide 19's White/Grey Box zone guided my own thesis workflow.
+- **Live facilitation (30–60 sec callback):** Switch briefly back to the Slido 1 Word Cloud tab and contrast it directly with where we landed:
+  - *Insight 1a callback:* Point out which words dominated 45 minutes ago (likely chatbots/LLMs) and name two areas missing from the cloud (e.g., Symbolic AI or classical ML foundations) to show how wide the toolkit actually is.
+  - *Insight 1b callback:* If any ethics, energy, or risk words appeared in the opening cloud, tie them directly back to cognitive friction and material proportionality.
+  - *Click to reveal Part 2 preview:* Show how Slide 19's White/Grey Box zone directly structured my PhD workflow—which we will unpack technically at 10:45.
 - **Callback:** Explicitly closes Slide 2's game and bridges Slide 19's spectrum to Session 2.
 - **Bridge:** Let's wrap up Part 1 with four concise take-home messages.
 :::
@@ -1121,7 +1189,7 @@ Anthony Fow Esteves · anthony.fow@univ-lyon1.fr
 ::::
 
 ::: {.footer}
-<span style="color: #e9ecef;">Built with <a href="[https://quarto.org](https://quarto.org)" style="color: #00d2d6;">Quarto</a> · Supported by FR BioEEnViS</span>
+<span style="color: #e9ecef;">Built with <a href="https://quarto.org" style="color: #00d2d6;">Quarto</a> · Supported by FR BioEEnViS</span>
 :::
 
 ::: {.notes}
