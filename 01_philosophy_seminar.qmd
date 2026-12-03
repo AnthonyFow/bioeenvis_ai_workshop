@@ -78,7 +78,14 @@ format:
         }
         .img-card img { margin: 0 !important; object-fit: contain; }
 
-        /* Slide 8 Taxonomy 2x2 Cards (Enlarged, Unclippable Top Label Bar) */
+        /* Slide 8 Taxonomy 2x2 Cards (Full-Width, Unclippable Top Label Bar) */
+        .taxo-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+          width: 100%;
+          margin-top: 4px;
+        }
         .taxo-card {
           background-color: #ffffff;
           border: 1.5px solid #ced4da;
@@ -88,7 +95,7 @@ format:
           justify-content: flex-start;
           align-items: center;
           width: 100%;
-          height: 245px;
+          height: 230px;
           padding: 4px 6px;
           gap: 4px;
           overflow: hidden;
@@ -136,8 +143,7 @@ format:
           justify-content: center;
         }
         .taxo-img-wrap img {
-          max-height: 195px;
-          width: auto;
+          max-height: 192px;
           max-width: 100%;
           object-fit: contain;
           margin: 0 !important;
@@ -166,19 +172,19 @@ format:
         .ref-footer { font-size: 0.50em; text-align: left; margin-top: 8px; line-height: 1.30; color: #5c636a; border-top: 1px solid #ced4da; padding-top: 5px; }
 
         /* Concept Bubbles for Taxonomy Morph (Slides 9 -> 10) */
-        .bubble-cloud { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; padding: 24px 14px; }
-        .pill { display: inline-block; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 0.68em; line-height: 1.25; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+        .bubble-cloud { display: flex; flex-wrap: wrap; gap: 11px; justify-content: center; align-items: center; padding: 22px 14px; }
+        .pill { display: inline-block; padding: 5px 11px; border-radius: 999px; font-weight: 600; font-size: 0.66em; line-height: 1.24; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
         .pill-grey { background: #dee2e6; color: #212529; border: 1.5px solid #868e96; }
         .pill-teal { background: #d3f2f2; color: #004d50; border: 1.5px solid #00a3a6; }
         .pill-blue { background: #d6e9f8; color: #003b5c; border: 1.5px solid #005a8c; }
         .pill-red  { background: #fde2e2; color: #8c1d18; border: 1.5px solid #e53935; }
 
         /* Nested Taxonomy Containers (Slide 10) */
-        .nest-ai  { background: #f8f9fa; border: 2.5px solid #005a8c; border-radius: 12px; padding: 10px 12px; }
-        .nest-ml  { background: #e6f6f6; border: 2px solid #00a3a6; border-radius: 10px; padding: 8px 11px; margin-top: 5px; }
-        .nest-dl  { background: #d6e9f8; border: 2px solid #005a8c; border-radius: 8px; padding: 7px 10px; margin-top: 6px; }
-        .nest-gen { background: #fdf0f0; border: 2px solid #e53935; border-radius: 8px; padding: 7px 10px; margin-top: 6px; }
-        .nest-label { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.74em; margin-bottom: 5px; display: block; }
+        .nest-ai  { background: #f8f9fa; border: 2.5px solid #005a8c; border-radius: 12px; padding: 9px 12px; }
+        .nest-ml  { background: #e6f6f6; border: 2px solid #00a3a6; border-radius: 10px; padding: 7px 10px; margin-top: 4px; }
+        .nest-dl  { background: #d6e9f8; border: 2px solid #005a8c; border-radius: 8px; padding: 7px 10px; margin-top: 5px; }
+        .nest-gen { background: #fdf0f0; border: 2px solid #e53935; border-radius: 8px; padding: 7px 10px; margin-top: 5px; }
+        .nest-label { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.72em; margin-bottom: 4px; display: block; }
 
         /* Fixed 3-Column Spectrum Bar (Slide 19) */
         .spectrum-bar {
@@ -438,12 +444,9 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 
 
 ## AI Is an Umbrella Term — Not a Monolith {.smaller}
-**Quick Poll (Slido 2):** Which of these four diagrams correctly organises Artificial Intelligence?
+**Quick Poll (Slido 2 · Code #3791 5273):** Which of these four diagrams correctly organises Artificial Intelligence?
 
-::: {.flex-row style="margin-top: 4px; gap: 14px;"}
-
-::: {.flex-col style="flex: 3.1; gap: 8px;"}
-::: {.flex-row style="gap: 10px;"}
+<div class="taxo-grid">
 <div class="taxo-card">
 <div class="taxo-header"><span class="taxo-badge">A</span><span class="taxo-label">A. Nested Algorithms</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_1_nested_algorithms.png" alt="A. Nested Algorithms"></div>
@@ -452,9 +455,6 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 <div class="taxo-header"><span class="taxo-badge">B</span><span class="taxo-label">B. AI / ML / DL / NLP / LLM</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_2_venn_nlp_llm.png" alt="B. AI / ML / DL / NLP / LLM"></div>
 </div>
-:::
-
-::: {.flex-row style="gap: 10px;"}
 <div class="taxo-card">
 <div class="taxo-header"><span class="taxo-badge">C</span><span class="taxo-label">C. AI / Data Science / Big Data</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_3_venn_bigdata.png" alt="C. AI / Data Science / Big Data"></div>
@@ -463,25 +463,14 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 <div class="taxo-header"><span class="taxo-badge">D</span><span class="taxo-label">D. CS / AI / Data Science / Math</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_4_venn_cs_stats.png" alt="D. CS / AI / Data Science / Math"></div>
 </div>
-:::
-:::
-
-::: {.flex-col style="flex: 0.9; justify-content: flex-start; gap: 12px;"}
-<div class="img-card" style="padding: 8px;">
-<div class="img-caption" style="font-size: 0.66em;">Slido 2 · #3791 5273</div>
-<img src="assets/images/slido_1_wordcloud_qr.png" style="max-height: 140px; max-width: 100%;" alt="Slido 2 QR Code">
 </div>
 
-::: {.fragment .box-teal style="margin-bottom: 0; font-size: 0.72em; padding: 11px 13px;"}
-**Answer: All four are partial lenses.**<br><br>
-There is no single formal definition of AI—each diagram highlights a different disciplinary cut (algorithms, language, data, or math).
-:::
-:::
-
+::: {.fragment .box-teal style="padding: 8px 14px; font-size: 0.72em; margin-top: 8px; margin-bottom: 0;"}
+**Answer: All four are partial lenses.** There is no single formal definition of AI—each diagram highlights a different disciplinary cut (algorithms, language, data, or math).
 :::
 
 ::: {.notes}
-- **Live facilitation (1–1.5 min; 30–45 sec debrief before clicking reveal):** Switch tab to Slido Poll 2 (Multiple Choice) while participants pick A, B, C, or D. React directly to the live bar chart before clicking to reveal the teal box:
+- **Live facilitation (1–1.5 min; 30–45 sec debrief before clicking reveal):** Switch tab to Slido Poll 2 (Multiple Choice, code #3791 5273) while participants pick A, B, C, or D. React directly to the live bar chart before clicking to reveal the teal strip:
   - *If votes split across options:* "This split actually proves the point—even among scientists looking at the same diagrams, we gravitate toward different boundaries."
   - *If one option dominates (e.g., A or D):* "Interesting—most of you picked [X], likely because it matches your own disciplinary anchor (algorithms vs. math/stats), yet notice how much each diagram leaves out."
   - *Click to reveal:* All four are partial lenses; as CESAB Day 1 emphasized, there is no single formal consensus definition of AI.
@@ -497,24 +486,25 @@ In practice, researchers encounter a scattered soup of overlapping terms and too
 
 ::: {.bubble-cloud}
 <span data-id="b-reg" class="pill pill-teal">Linear &amp; Logistic Regression</span>
-<span data-id="b-gpt" class="pill pill-red">Large Language Models (LLMs): ChatGPT / Claude / Perplexity</span>
+<span data-id="b-gpt" class="pill pill-red">Large Language Models (LLMs — e.g., powering ChatGPT, Claude)</span>
 <span data-id="b-sym" class="pill pill-grey">Symbolic Logic &amp; Rules</span>
 <span data-id="b-pca" class="pill pill-teal">Principal Component Analysis (PCA) &amp; UMAP</span>
 <span data-id="b-cnn" class="pill pill-blue">Convolutional &amp; Recurrent Neural Networks (CNN &amp; RNN)</span>
 <span data-id="b-ds"  class="pill pill-grey">Data Science &amp; Statistics</span>
 <span data-id="b-rf"  class="pill pill-teal">Random Forest &amp; Decision Trees</span>
+<span data-id="b-gen-other" class="pill pill-red">Image, Audio &amp; Bio-Generative Models (Diffusion, Proteins)</span>
 <span data-id="b-rob" class="pill pill-grey">Intelligent Robots</span>
 <span data-id="b-mlp" class="pill pill-blue">Multi-Layer Perceptrons (MLP)</span>
 <span data-id="b-svm" class="pill pill-teal">Support Vector Machines (SVM)</span>
 <span data-id="b-kg"  class="pill pill-grey">Knowledge Representation</span>
 :::
 
-<div style="text-align: center; font-size: 0.80em; color: #495057; margin-top: 22px;">
+<div style="text-align: center; font-size: 0.80em; color: #495057; margin-top: 20px;">
 Which field contains which—and where do everyday chatbots actually sit?
 </div>
 
 ::: {.notes}
-- **Spoken core (20 sec):** When you start reading AI literature as a domain researcher, you run straight into this wall of overlapping terms—regressions, PCA, random forests, CNNs, symbolic rules, and LLMs all thrown into the same conversation.
+- **Spoken core (20 sec):** When you start reading AI literature as a domain researcher, you run straight into this wall of overlapping terms—regressions, PCA, random forests, CNNs, symbolic rules, LLMs, and diffusion or protein-generation models all thrown into the same conversation.
 - **Callback:** Connects the four messy Venn diagrams on Slide 8 to the concrete tools researchers encounter.
 - **Bridge:** Let's sort these pills into their actual nested structure.
 :::
@@ -563,8 +553,11 @@ Organizing the umbrella into parallel domains and nested subsets:
 </div>
 
 ::: {.nest-gen}
-<span class="nest-label" style="color: #8c1d18;">GENERATIVE AI &amp; LLMs (A small, highly visible subset)</span>
-<span data-id="b-gpt" class="pill pill-red">Large Language Models (LLMs): ChatGPT / Claude / Perplexity</span>
+<span class="nest-label" style="color: #8c1d18;">GENERATIVE AI (A small, highly visible subset)</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
+<span data-id="b-gpt" class="pill pill-red">Large Language Models (LLMs — e.g., powering ChatGPT, Claude)</span>
+<span data-id="b-gen-other" class="pill pill-red">Image, Audio &amp; Bio-Generative Models (Diffusion, Proteins)</span>
+</div>
 :::
 :::
 :::
@@ -578,8 +571,8 @@ Organizing the umbrella into parallel domains and nested subsets:
 </div>
 
 ::: {.notes}
-- **Spoken core:** Point directly to the small red box at the bottom right (GenAI / LLMs). Reconnect explicitly to Slide 2's word cloud: GenAI dominates our mental picture not because it *is* all of AI, but because of **accessibility**—anyone can ask a chatbot for a dinner recipe, whereas very few people will train a CNN or build a constraint solver. Be candid: AI capabilities are advancing rapidly and producing real scientific breakthroughs (like AlphaFold), so denying its utility makes no sense.
-- **Callback:** Closes the loop on Slide 2's word cloud bias and sets up the taxonomy needed to understand where neural networks and LLMs live.
+- **Spoken core:** Point directly to the small red box at the bottom right (Generative AI). Clarify two distinctions carefully: (1) ChatGPT, Claude, and Perplexity are user-facing **applications** built on top of Large Language Models (LLMs), not the entirety of LLMs themselves; and (2) Generative AI extends well beyond text to include non-text diffusion models (image/audio) and biological sequence/structure generators (e.g., protein design). Reconnect explicitly to Slide 2's word cloud: GenAI dominates our mental picture not because it *is* all of AI, but because of **accessibility**—anyone can ask a chatbot for a dinner recipe, whereas very few people will train a CNN or build a constraint solver. Be candid: AI capabilities are advancing rapidly and producing real scientific breakthroughs (like AlphaFold), so denying its utility makes no sense.
+- **Callback:** Closes the loop on Slide 2's word cloud bias and sets up the taxonomy needed to understand where neural networks and generative models live.
 - **Bridge:** And this leads directly to a personal misconception—and a paradox—that hit close to home for me when I began learning these methods...
 :::
 
@@ -831,29 +824,48 @@ As variables accumulate across the same <strong>100 sites</strong>, predictors b
 </div>
 <div class="s15-vis-card">
 <svg viewBox="0 0 300 135" style="width: 100%; height: 135px; display: block;">
-  <line x1="132" y1="106" x2="132" y2="16" stroke="#495057" stroke-width="1.5"/>
-  <line x1="132" y1="106" x2="262" y2="86" stroke="#495057" stroke-width="1.5"/>
-  <line x1="132" y1="106" x2="36" y2="82" stroke="#495057" stroke-width="1.5"/>
-  <path d="M 62 72 Q 145 48 232 62 Q 195 36 142 30 Q 92 38 62 72 Z" fill="#00a3a6" fill-opacity="0.22" stroke="#005a8c" stroke-width="1.8"/>
-  <path d="M 96 54 Q 148 44 202 49" fill="none" stroke="#005a8c" stroke-width="1" stroke-dasharray="3 2"/>
-  <path d="M 114 37 Q 134 55 154 64" fill="none" stroke="#005a8c" stroke-width="1" stroke-dasharray="3 2"/>
-  <line x1="88" y1="64" x2="88" y2="84" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
-  <line x1="126" y1="45" x2="126" y2="75" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
-  <line x1="176" y1="48" x2="176" y2="78" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
-  <line x1="212" y1="58" x2="212" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2 2"/>
-  <circle cx="88" cy="64" r="3.5" fill="#005a8c"/>
-  <circle cx="110" cy="52" r="3.5" fill="#00a3a6"/>
-  <circle cx="126" cy="45" r="3.5" fill="#005a8c"/>
-  <circle cx="154" cy="39" r="3.5" fill="#00a3a6"/>
-  <circle cx="176" cy="48" r="3.5" fill="#005a8c"/>
-  <circle cx="196" cy="44" r="3.5" fill="#00a3a6"/>
-  <circle cx="212" cy="58" r="3.5" fill="#005a8c"/>
-  <circle cx="146" cy="61" r="3.5" fill="#e53935"/>
-  <text x="132" y="12" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#212529">O<tspan dy="2" font-size="8.5">2</tspan></text>
-  <text x="274" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#212529">Temp</text>
-  <text x="24" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#212529">pH</text>
+  <defs>
+    <linearGradient id="richness-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#005a8c"/>
+      <stop offset="50%" stop-color="#00a3a6"/>
+      <stop offset="100%" stop-color="#d95f02"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="96" x2="128" y2="114" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="128" y1="114" x2="204" y2="96" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="116" y1="16" x2="204" y2="34" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="116" y1="16" x2="40" y2="34" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="204" y1="34" x2="128" y2="52" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="40" y1="34" x2="128" y2="52" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="40" y1="96" x2="40" y2="34" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="204" y1="96" x2="204" y2="34" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="128" y1="114" x2="128" y2="52" stroke="#dee2e6" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <line x1="116" y1="78" x2="116" y2="16" stroke="#495057" stroke-width="1.6"/>
+  <line x1="116" y1="78" x2="204" y2="96" stroke="#495057" stroke-width="1.6"/>
+  <line x1="116" y1="78" x2="40" y2="96" stroke="#495057" stroke-width="1.6"/>
+  <circle cx="82" cy="40" r="3.9" fill="#005a8c" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="104" cy="32" r="3.9" fill="#005a8c" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="122" cy="44" r="3.9" fill="#006d95" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="94" cy="56" r="3.9" fill="#00839d" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="140" cy="39" r="3.9" fill="#008ca1" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="70" cy="70" r="3.9" fill="#00a3a6" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="114" cy="65" r="3.9" fill="#00a3a6" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="146" cy="60" r="3.9" fill="#2c9b88" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="98" cy="84" r="3.9" fill="#6e8f58" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="132" cy="82" r="3.9" fill="#a8792b" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="166" cy="56" r="3.9" fill="#c46c15" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="158" cy="86" r="3.9" fill="#d95f02" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="184" cy="76" r="3.9" fill="#d95f02" stroke="#ffffff" stroke-width="0.8"/>
+  <circle cx="174" cy="96" r="3.9" fill="#c94f00" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="116" y="11" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#212529">O<tspan dy="2" font-size="8">2</tspan></text>
+  <text x="219" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#212529">Temp</text>
+  <text x="25" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#212529">pH</text>
+  <text x="273" y="15" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#212529">Richness</text>
+  <text x="273" y="28" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#005a8c">High</text>
+  <rect x="268" y="33" width="10" height="72" rx="2" fill="url(#richness-grad)" stroke="#495057" stroke-width="0.7"/>
+  <text x="273" y="117" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#d95f02">Low</text>
 </svg>
-<div class="s15-vis-cap"><strong>3D:</strong> Gently curved surface across interacting variables.</div>
+<div class="s15-vis-cap"><strong>3D:</strong> 3 predictors (Temp, pH, O<sub>2</sub>); color encodes Species Richness.</div>
 </div>
 <div class="s15-vis-card">
 <img src="assets/images/cesab_manifold_swissroll.png" style="max-height: 135px; max-width: 100%; object-fit: contain; margin: 0;" alt="CESAB Swiss Roll Manifold">
@@ -880,7 +892,7 @@ Dimensionality reduction (PCA/UMAP) + <strong>Machine Learning</strong> <em>(whe
 ::: {.notes}
 - **Spoken core (2 clicks):**
   - *Initial state (Row 1):* Anchor the room on one concrete running example—100 river sites predicting **species richness**. Walk across the top progression (`1D` $\rightarrow$ `3D` $\rightarrow$ `50D`): as variables accumulate across the same 100 sites, predictors interact non-linearly, data space gets sparse, and classical models run out of degrees of freedom.
-  - *Click 1 (Row 2 — 3 aligned visuals):* Compare left to right: in 1D, a straight line summarizes Temperature vs. Richness cleanly; in 3D (`Temp`, `pH`, `O₂`), a gently curved response surface still captures interactions; by 50D, sites sit on a curved lower-dimensional manifold (Swiss Roll) where naive straight-line Euclidean distances misidentify truly similar sites.
+  - *Click 1 (Row 2 — 3 aligned visuals):* Compare left to right: in 1D, a straight line summarizes Temperature vs. Richness cleanly; in 3D, all three axes are already occupied by predictors (`Temp`, `pH`, `O₂`), so we have to encode **Species Richness** via the color scale (orange = low, teal = medium, blue = high)—already reaching the limit of direct human visualization; by 50D, sites sit on a curved lower-dimensional manifold (Swiss Roll) where naive straight-line Euclidean distances misidentify truly similar sites.
   - *Click 2 (Row 3 — The Methodological Filter):* Match each regime directly to the right branch of the AI umbrella—Stage 1 stays in classical stats, Stage 2 justifies tabular ML (explicitly flagging where my PhD sits), and Stage 3 justifies Deep Learning or Symbolic AI.
 - **Callback:** Links back to Slide 12's expertise thought experiment—domain framing comes first, then this filter checks whether AI is warranted.
 - **Bridge:** Now suppose our river study genuinely hits Stage 2 (50 variables, non-linear thresholds). What actually changes under the hood when we step into Machine Learning?
@@ -891,13 +903,15 @@ Dimensionality reduction (PCA/UMAP) + <strong>Machine Learning</strong> <em>(whe
 *Suppose our 100 river sites reach Stage 2 (50 variables, non-linear thresholds). What actually changes when stepping into ML?*
 
 ::: {.flex-row style="margin-top: 6px;"}
-::: {.flex-col}
-::: {.box-grey style="height: 100%; margin-bottom: 0; padding: 10px 14px; font-size: 0.76em;"}
+::: {.flex-col style="flex: 1.2;"}
+::: {.box-grey style="height: 100%; margin-bottom: 0; padding: 10px 14px; font-size: 0.74em;"}
 **Stage 1: Classical Baseline (Limited number of variables)**
 
-$$\text{Richness} = a \cdot \text{Temp} + b + \varepsilon$$
+<div style="font-size: 0.86em;">
+$$\text{Richness}_i \sim \mathcal{N}(a \cdot \text{Temp}_i + b,\; \sigma), \quad \sigma \sim \mathcal{N}^+(0, \tau)$$
+</div>
 
-1–3 predictors, solved analytically via OLS/GLM; slope $a$ carries a **closer biological meaning**.
+*Illustrative simple baseline (1–3 predictors, strictly positive Half-Normal prior on $\sigma$, priors on $a, b$); slope $a$ carries a **closer biological meaning**.*
 :::
 :::
 
@@ -905,7 +919,7 @@ $$\text{Richness} = a \cdot \text{Temp} + b + \varepsilon$$
 <h3 style="margin: 0; color: #6c757d;">→</h3>
 :::
 
-::: {.flex-col .flex-2}
+::: {.flex-col style="flex: 1.8;"}
 ::: {.fragment fragment-index="1" .box-teal style="height: 100%; margin-bottom: 0; padding: 10px 14px; font-size: 0.74em;"}
 **Stage 2: Same Study Framed as Machine Learning**
 
@@ -932,7 +946,7 @@ $$\text{Richness} \sim f(\text{50 chemical, climate, and land-use features})$$
   <td style="padding: 5px 14px; color: #005a8c; font-weight: 600;">Target / Label &amp; Loss Function</td>
 </tr>
 <tr>
-  <td style="padding: 5px 14px;">Mechanistic / Biological parameters</td>
+  <td style="padding: 5px 14px;">Statistical / Biological parameters (potentially mechanistic)</td>
   <td style="padding: 5px 14px; color: #005a8c; font-weight: 600;">Weights / Hyperparameters</td>
 </tr>
 </table>
@@ -943,9 +957,9 @@ $$\text{Richness} \sim f(\text{50 chemical, climate, and land-use features})$$
 
 ::: {.notes}
 - **Spoken core (2 clicks):**
-  - *Initial state:* Stay on the same 100-river-site richness study. In Stage 1 (limited number of variables), OLS/GLM gives an analytical solution and a slope $a$ with a closer biological meaning. Walk briefly down the left-to-right translation dictionary below so biostatistics users recognize the parallel terms.
+  - *Initial state:* Stay on the same 100-river-site richness study. Clarify explicitly that Stage 1 here is strictly an illustrative simple Bayesian regression example (not itself a mechanistic model) used to contrast low-dimensional statistical parameterization against high-dimensional ML weights: with a limited number of variables and explicit priors (a strictly positive Half-Normal prior on $\sigma$, plus priors on $a$ and $b$), slope $a$ carries a closer biological meaning. Walk briefly down the left-to-right translation dictionary below so biostatistics users recognize the parallel terms.
   - *Click 1 (Stage 2 ML framing):* At 50 non-linear features, ML is not magic—it breaks the problem into three explicit components: the **Model** (mapping features to predictions), the **Loss Function** (measuring error—MSE for continuous richness, Cross-Entropy for status classes), and the **Solver** (iteratively updating weights to minimize that loss).
-  - *Click 2 (Red key difference bar):* Highlight the core scientific caveat—unlike slope $a$, ML weights optimize prediction and rarely carry direct biological meaning, which is why exhausting classical EDA comes first.
+  - *Click 2 (Red key difference bar):* Highlight the core scientific caveat—unlike statistical or potentially mechanistic parameters such as slope $a$, ML weights optimize prediction and rarely carry direct biological meaning, which is why exhausting classical EDA comes first.
 - **Callback:** Directly continues the river scenario from Slide 15 and maps onto the toolkit hierarchy from Slide 10.
 - **Bridge:** Now let's pause for two minutes and apply this exact framing to a research question from your own work.
 :::

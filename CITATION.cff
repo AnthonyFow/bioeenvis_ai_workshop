@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Let's Talk About AI: Epistemology, Foundations & Applied Machine Learning in Ecotoxicology"
+message: "If you use or reference these slides or workshop materials, please cite them as below."
+type: dataset
+authors:
+  - family-names: "Fow Esteves"
+    given-names: "Anthony Jeanpier"
+    affiliation: "LBBE – Université Claude Bernard Lyon 1 (UMR CNRS 5558) | Ecotox – UR RiverLy (INRAE)"
+    orcid: "https://orcid.org/0000-0002-9507-0225"
+repository-code: "https://github.com/AnthonyFow/bioeenvis_ai_workshop"
+url: "https://AnthonyFow.github.io/bioeenvis_ai_workshop"
+abstract: >-
+  Two-part FR BioEEnViS knowledge-sharing seminar materials (Part 1: Philosophy, Taxonomy & ML Foundations;
+  Part 2: Beyond Standardised Guidelines — Explainable ML Case Study for Model-Guided Ecotoxicological Study Designs).
+keywords:
+  - ecotoxicology
+  - machine learning
+  - explainable AI
+  - GUTS
+  - TKTD
+  - experimental design
+  - Quarto
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-15"
