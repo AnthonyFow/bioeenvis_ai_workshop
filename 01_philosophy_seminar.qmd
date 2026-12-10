@@ -95,7 +95,7 @@ format:
           justify-content: flex-start;
           align-items: center;
           width: 100%;
-          height: 230px;
+          height: 265px;
           padding: 4px 6px;
           gap: 4px;
           overflow: hidden;
@@ -143,7 +143,8 @@ format:
           justify-content: center;
         }
         .taxo-img-wrap img {
-          max-height: 192px;
+          height: 100%;
+          max-height: 226px;
           max-width: 100%;
           object-fit: contain;
           margin: 0 !important;
@@ -231,14 +232,14 @@ format:
 <h1>Let's Talk About AI</h1>
 <div class="subtitle-main">Epistemology, Foundations &amp; Applied Machine Learning in Ecotoxicology</div>
 <div class="subtitle-sub">Restitution of the FRB-CESAB 'AI for Ecologists: A Toolkit' Training — FR BioEEnViS</div>
-<div class="meta-line"><strong>Anthony Fow Esteves</strong></div>
-<div class="meta-inst">LBBE – UCB Lyon 1 (UMR CNRS 5558) | Ecotox – UR RiverLy (INRAE)</div>
+<div class="meta-line"><strong>Anthony Fow Esteves</strong> <img src="assets/images/ws2/pe.webp" style="height:0.78em; vertical-align:middle; margin-left:8px;" alt="PE"></div>
+<div class="meta-inst">LBBE – UCB Lyon 1 (UMR CNRS 5558) | Ecotox – UR RiverLy (INRAE) <img src="assets/images/ws2/fr.webp" style="height:0.95em; vertical-align:middle; margin-left:8px;" alt="FR"></div>
 <div class="meta-inst">December 16, 2026</div>
 :::
 
 ::: {.notes}
 - **Spoken core (30-sec icebreaker):** Good morning everyone. Before we begin, I want to set expectations honestly—mostly to take the pressure off myself. I am not a computer scientist or an AI specialist; I am a PhD student in ecotoxicology trained in classical statistics and mechanistic modelling. My goal today is not to lecture from above, but to share a structured, critical compass from the FRB-CESAB training I attended thanks to FR BioEEnViS.
-- **Callback:** None (opening slide).
+- **Callback:** None (opening slide)..
 - **Bridge:** Instead of starting with definitions, let's see what is already in the room with a quick game.
 :::
 
@@ -253,7 +254,7 @@ format:
 </h3>
 
 ::: {.box-grey}
-- Go to <span style="color: #000000;">**slido.com**</span> and enter code <span style="color: #000000;">**#3791 5273**</span> (or scan the QR code).
+- Go to <span style="color: #000000;">**slido.com**</span> and enter code <span style="color: #000000;">**#3791 5274**</span> (or scan the QR code).
 - Submit <span style="color: #000000;">**as many words as you like**</span> — we will capture this baseline map now and revisit it at the end of Part 1.
 :::
 :::
@@ -444,23 +445,23 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 
 
 ## AI Is an Umbrella Term — Not a Monolith {.smaller}
-**Quick Poll (Slido 2 · Code #3791 5273):** Which of these four diagrams correctly organises Artificial Intelligence?
+**Quick Poll (Slido 2 · Code #3791 5274):** Which of these four diagrams correctly organises Artificial Intelligence?
 
 <div class="taxo-grid">
 <div class="taxo-card">
-<div class="taxo-header"><span class="taxo-badge">A</span><span class="taxo-label">A. Nested Algorithms</span></div>
+<div class="taxo-header"><span class="taxo-badge">A</span><span class="taxo-label">Nested Algorithms</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_1_nested_algorithms.png" alt="A. Nested Algorithms"></div>
 </div>
 <div class="taxo-card">
-<div class="taxo-header"><span class="taxo-badge">B</span><span class="taxo-label">B. AI / ML / DL / NLP / LLM</span></div>
+<div class="taxo-header"><span class="taxo-badge">B</span><span class="taxo-label">AI / ML / DL / NLP / LLM</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_2_venn_nlp_llm.png" alt="B. AI / ML / DL / NLP / LLM"></div>
 </div>
 <div class="taxo-card">
-<div class="taxo-header"><span class="taxo-badge">C</span><span class="taxo-label">C. AI / Data Science / Big Data</span></div>
+<div class="taxo-header"><span class="taxo-badge">C</span><span class="taxo-label">AI / Data Science / Big Data</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_3_venn_bigdata.png" alt="C. AI / Data Science / Big Data"></div>
 </div>
 <div class="taxo-card">
-<div class="taxo-header"><span class="taxo-badge">D</span><span class="taxo-label">D. CS / AI / Data Science / Math</span></div>
+<div class="taxo-header"><span class="taxo-badge">D</span><span class="taxo-label">CS / AI / Data Science / Math</span></div>
 <div class="taxo-img-wrap"><img src="assets/images/taxo_4_venn_cs_stats.png" alt="D. CS / AI / Data Science / Math"></div>
 </div>
 </div>
@@ -470,7 +471,7 @@ Autonomy to assess which algorithms fit your research question ([ai-ecol.github.
 :::
 
 ::: {.notes}
-- **Live facilitation (1–1.5 min; 30–45 sec debrief before clicking reveal):** Switch tab to Slido Poll 2 (Multiple Choice, code #3791 5273) while participants pick A, B, C, or D. React directly to the live bar chart before clicking to reveal the teal strip:
+- **Live facilitation (1–1.5 min; 30–45 sec debrief before clicking reveal):** Switch tab to Slido Poll 2 (Multiple Choice, code #3791 5274) while participants pick A, B, C, or D. React directly to the live bar chart before clicking to reveal the teal strip:
   - *If votes split across options:* "This split actually proves the point—even among scientists looking at the same diagrams, we gravitate toward different boundaries."
   - *If one option dominates (e.g., A or D):* "Interesting—most of you picked [X], likely because it matches your own disciplinary anchor (algorithms vs. math/stats), yet notice how much each diagram leaves out."
   - *Click to reveal:* All four are partial lenses; as CESAB Day 1 emphasized, there is no single formal consensus definition of AI.
@@ -589,36 +590,119 @@ My initial misconception: assuming neural networks work like our brain — they 
 ::: {.flex-col .fragment fragment-index="1"}
 ::: {.box-grey style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0; padding: 11px 15px;"}
 <div>
-**Biological Brain**
+**Biological Neural Network**
 
-- ~**20 W** power budget; slow electrochemical ionic spikes.
 - Diverse chemical neurotransmitters &amp; **local synaptic plasticity**.
-- Learns flexibly and generalizes from few exposures.
+- ~**20 W** power budget; slow electrochemical ionic spikes.
+- Learns flexibly and generalizes from **few exposures**.
 </div>
 
-<div class="plot-placeholder" style="margin-top: 6px; min-height: 140px;">
-**[IMAGE: Biological Brain / Synaptic Network]**<br>
-Save file as: <code>assets/images/bio_brain_network.png</code>
-<!-- ![](assets/images/bio_brain_network.png){style="max-height: 132px; object-fit: contain;"} -->
+```{=html}
+<div class="img-card" style="margin-top: 6px; padding: 6px 8px; height: 140px;">
+<svg viewBox="0 0 460 130" style="width: 100%; height: 100%; display: block;">
+  <!-- Curved axons (como dibujado) -->
+  <path d="M 88 36 C 130 22, 160 54, 198 58" fill="none" stroke="#495057" stroke-width="2.2"/>
+  <path d="M 88 94 C 130 108, 160 76, 198 72" fill="none" stroke="#495057" stroke-width="2.2"/>
+  <path d="M 236 65 C 278 48, 305 34, 344 38" fill="none" stroke="#495057" stroke-width="2.2"/>
+  <path d="M 236 65 C 278 82, 305 96, 344 92" fill="none" stroke="#495057" stroke-width="2.2"/>
+  <path d="M 82 48 C 72 68, 92 72, 82 84" fill="none" stroke="#adb5bd" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Neurotransmisor / local synaptic plasticity -->
+  <circle cx="201" cy="58" r="7" fill="#00a3a6" fill-opacity="0.22"/>
+  <circle cx="199" cy="56" r="2.2" fill="#00a3a6"/>
+  <circle cx="203" cy="60" r="2" fill="#00a3a6"/>
+  <circle cx="201" cy="72" r="7" fill="#00a3a6" fill-opacity="0.22"/>
+  <circle cx="199" cy="74" r="2.2" fill="#00a3a6"/>
+  <circle cx="203" cy="70" r="2" fill="#00a3a6"/>
+  <circle cx="346" cy="38" r="7" fill="#00a3a6" fill-opacity="0.22"/>
+  <circle cx="345" cy="36" r="2.2" fill="#00a3a6"/>
+  <circle cx="348" cy="40" r="2" fill="#00a3a6"/>
+
+  <!-- Neuron 1 (arriba izq - soma estrellado + dendritas ramificadas) -->
+  <path d="M 66 22 L 56 14 M 66 22 L 62 11 M 58 36 L 45 31 M 58 36 L 47 43 M 66 49 L 56 56" stroke="#495057" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 66 22 Q 76 28 88 36 Q 76 42 66 49 Q 64 41 58 36 Q 64 31 66 22 Z" fill="#dee2e6" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="71" cy="36" r="3.5" fill="#495057"/>
+
+  <!-- Neuron 2 (abajo izq) -->
+  <path d="M 66 80 L 56 73 M 58 94 L 45 88 M 58 94 L 46 101 M 66 108 L 56 116 M 66 108 L 63 119" stroke="#495057" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 66 80 Q 76 87 88 94 Q 76 101 66 108 Q 64 100 58 94 Q 64 88 66 80 Z" fill="#dee2e6" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="71" cy="94" r="3.5" fill="#495057"/>
+
+  <!-- Central Neuron (hub intermedio) -->
+  <path d="M 213 48 L 204 38 M 213 48 L 214 35 M 207 65 L 197 65 M 213 82 L 204 92 M 213 82 L 214 95" stroke="#495057" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 213 48 Q 224 56 236 65 Q 224 74 213 82 Q 211 72 207 65 Q 211 58 213 48 Z" fill="#dee2e6" stroke="#495057" stroke-width="2.1" stroke-linejoin="round"/>
+  <circle cx="218" cy="65" r="4" fill="#495057"/>
+
+  <!-- Neuron 4 (arriba der) -->
+  <path d="M 358 23 L 348 15 M 374 24 L 385 15 M 378 38 L 392 34 M 378 38 L 390 45 M 372 51 L 382 58" stroke="#495057" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 358 23 Q 368 27 378 38 Q 370 46 372 51 Q 361 44 350 38 Q 357 31 358 23 Z" fill="#dee2e6" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="366" cy="38" r="3.5" fill="#495057"/>
+
+  <!-- Neuron 5 (abajo der) -->
+  <path d="M 358 107 L 348 115 M 374 106 L 385 115 M 378 92 L 392 96 M 378 92 L 390 85 M 372 79 L 382 72" stroke="#495057" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 358 107 Q 368 103 378 92 Q 370 84 372 79 Q 361 86 350 92 Q 357 99 358 107 Z" fill="#dee2e6" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="366" cy="92" r="3.5" fill="#495057"/>
+
+  <!-- Labels -->
+  <text x="142" y="19" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#495057">Asynchronous ionic spikes</text>
+  <text x="225" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#006f7a">Local synaptic plasticity</text>
+</svg>
 </div>
+```
 :::
 :::
 
 ::: {.flex-col .fragment fragment-index="2"}
 ::: {.box-teal style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0; padding: 11px 15px;"}
 <div>
-**Artificial Neural Networks**
+**Artificial Neural Network**
 
-- Matrix multiplications over floating-point weights.
 - **Global backpropagation** optimizing a mathematical loss function.
-- Requires massive datasets and computational energy.
+- Fast floating-point matrix multiplications; massive compute energy.
+- Requires **massive datasets** to generalize.
 </div>
 
-<div class="plot-placeholder" style="margin-top: 6px; min-height: 140px;">
-**[IMAGE: Artificial Neural Network / Perceptron Layers]**<br>
-Save file as: <code>assets/images/ann_perceptron_layers.png</code>
-<!-- ![](assets/images/ann_perceptron_layers.png){style="max-height: 132px; object-fit: contain;"} -->
+```{=html}
+<div class="img-card" style="margin-top: 6px; padding: 6px 8px; height: 140px;">
+<svg viewBox="0 0 460 130" style="width: 100%; height: 100%; display: block;">
+  <defs>
+    <marker id="ann-fwd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#005a8c"/>
+    </marker>
+    <marker id="ann-bwd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e53935"/>
+    </marker>
+  </defs>
+  <line x1="91" y1="32" x2="207" y2="26" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="32" x2="207" y2="58" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="32" x2="207" y2="90" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="60" x2="207" y2="26" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="60" x2="207" y2="58" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="60" x2="207" y2="90" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="88" x2="207" y2="26" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="88" x2="207" y2="58" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="91" y1="88" x2="207" y2="90" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="231" y1="26" x2="347" y2="45" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="231" y1="26" x2="347" y2="75" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="231" y1="58" x2="347" y2="45" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="231" y1="58" x2="347" y2="75" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="231" y1="90" x2="347" y2="45" stroke="#adb5bd" stroke-width="1.3"/>
+  <line x1="231" y1="90" x2="347" y2="75" stroke="#adb5bd" stroke-width="1.3"/>
+  <circle cx="80" cy="32" r="10" fill="#e6f6f6" stroke="#00a3a6" stroke-width="2"/>
+  <circle cx="80" cy="60" r="10" fill="#e6f6f6" stroke="#00a3a6" stroke-width="2"/>
+  <circle cx="80" cy="88" r="10" fill="#e6f6f6" stroke="#00a3a6" stroke-width="2"/>
+  <circle cx="220" cy="26" r="10" fill="#d6e9f8" stroke="#005a8c" stroke-width="2"/>
+  <circle cx="220" cy="58" r="10" fill="#d6e9f8" stroke="#005a8c" stroke-width="2"/>
+  <circle cx="220" cy="90" r="10" fill="#d6e9f8" stroke="#005a8c" stroke-width="2"/>
+  <circle cx="360" cy="45" r="10" fill="#005a8c" stroke="#003b5c" stroke-width="2"/>
+  <circle cx="360" cy="75" r="10" fill="#005a8c" stroke="#003b5c" stroke-width="2"/>
+  <line x1="115" y1="12" x2="325" y2="12" stroke="#005a8c" stroke-width="1.8" marker-end="url(#ann-fwd)"/>
+  <text x="220" y="9" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#005a8c">Forward matrix pass (W · x + b)</text>
+  <path d="M 360 95 L 360 114 L 88 114" fill="none" stroke="#e53935" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#ann-bwd)"/>
+  <text x="224" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#8c1d18">Global backpropagation (∇ Loss)</text>
+</svg>
 </div>
+```
 :::
 :::
 
@@ -975,7 +1059,7 @@ How would you formulate one question from your own research as <span style="colo
 </h3>
 
 ::: {.box-teal}
-In **Slido 3** (Code: <code>#3791 5273</code>), write a short 1-line formulation:
+In **Slido 3** (Code: <code>#3791 5274</code>), write a short 1-line formulation:
 
 1. **Target ($Y$):** What do you want to explain or predict? *(continuous value or category?)*
 2. **Features ($X$):** What predictors do you have—and roughly how many dimensions ($d$)?
@@ -1137,19 +1221,18 @@ Breiman, L. (2001). Statistical modeling: The two cultures. *Statistical Science
 :::
 :::
 
-::: {.flex-col style="border-left: 2px dashed #ced4da; padding-left: 22px; justify-content: center; gap: 12px;"}
-<div class="plot-placeholder" style="min-height: 195px;">
-**[QR CODE: FRB-CESAB Course]**<br>
-<a href="https://ai-ecol.github.io/">ai-ecol.github.io</a><br>
-<code>assets/images/qr_cesab_course.png</code>
-<!-- ![](assets/images/qr_cesab_course.png){width="140px"} -->
-</div>
+::: {.flex-col style="border-left: 2px dashed #ced4da; padding-left: 26px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;"}
 
-<div class="plot-placeholder" style="min-height: 195px;">
-**[QR CODE: Workshop Site &amp; Contact]**<br>
-<code>assets/images/qr_workshop_contact.png</code>
-<!-- ![](assets/images/qr_workshop_contact.png){width="140px"} -->
-</div>
+::: {style="text-align: center; margin-bottom: 20px;"}
+![](assets/images/cesab_qr.svg){width="200px" style="display: block; margin: 0 auto 8px auto;"}
+*[FRB-CESAB Course](https://ai-ecol.github.io/)*
+:::
+
+::: {style="text-align: center;"}
+![](assets/images/poster_qr.svg){width="200px" style="display: block; margin: 0 auto 8px auto;"}
+*[Seminar Site & Contact](https://github.com/AnthonyFow/bioeenvis_ai_workshop)*
+:::
+
 :::
 
 :::
@@ -1163,47 +1246,25 @@ Breiman, L. (2001). Statistical modeling: The two cultures. *Statistical Science
 
 ## {background-color="#005a8c"}
 
-<br><br>
-<div style="font-size: 2.8em; text-align: center; color: #ffffff; font-family: 'Space Grotesk', sans-serif; font-weight: 700;">
-Thank you — Questions?
-</div>
-<div style="font-size: 0.95em; text-align: center; color: #00d2d6; margin-top: 10px;">
-Anthony Fow Esteves · anthony.fow@univ-lyon1.fr
+::: {.center-content style="color: #ffffff; justify-content: center; gap: 36px;"}
+
+<div style="font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-size: 2.8em; font-weight: 700; color: #ffffff; letter-spacing: -0.01em;">
+Thank you &amp; Questions?
 </div>
 
-<br><br>
-
-:::: {.columns}
-::: {.column width="30%"}
-<div class="plot-placeholder" style="height: 100px; background: rgba(255,255,255,0.92);">
-<code>assets/images/LBBE_LOGO_color.png</code>
-<!-- ![](assets/images/LBBE_LOGO_color.png){height="75px"} -->
+<div style="font-size: 0.95em; color: #e9ecef; margin-top: -18px;">
+FR BioEEnViS Knowledge-Sharing Seminar · LBBE / INRAE · December 16, 2026
 </div>
-:::
 
-::: {.column width="5%"}
-:::
-
-::: {.column width="30%"}
-<div class="plot-placeholder" style="height: 100px; background: rgba(255,255,255,0.92);">
-<code>assets/images/INRAE_LOGO_color.png</code>
-<!-- ![](assets/images/INRAE_LOGO_color.png){height="75px"} -->
+<div style="display: flex; align-items: center; justify-content: center; gap: 48px; width: 85%; margin-top: 24px;">
+<div style="flex: 1; display: flex; justify-content: center;">
+<img src="assets/images/logos/LBBE_LOGO.png" style="max-height: 95px; max-width: 240px; object-fit: contain;" alt="LBBE Logo">
 </div>
-:::
-
-::: {.column width="5%"}
-:::
-
-::: {.column width="30%"}
-<div class="plot-placeholder" style="height: 100px; background: rgba(255,255,255,0.92);">
-<code>assets/images/BIOEENVIS_LOGO.png</code>
-<!-- ![](assets/images/BIOEENVIS_LOGO.png){height="75px"} -->
+<div style="flex: 1; display: flex; justify-content: center;">
+<img src="assets/images/logos/INRAE_LOGO.png" style="max-height: 95px; max-width: 240px; object-fit: contain;" alt="INRAE Logo">
 </div>
-:::
-::::
+</div>
 
-::: {.footer}
-<span style="color: #e9ecef;">Built with <a href="https://quarto.org" style="color: #00d2d6;">Quarto</a> · Supported by FR BioEEnViS</span>
 :::
 
 ::: {.notes}

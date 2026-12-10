@@ -395,7 +395,7 @@ Guiding laboratory study designs, not black-box prediction.
 
 ::: {.notes}
 20-second orientation for newcomers joining only for Part 2: this spectrum runs from White Box models (explicit domain equations—here mechanistic GUTS and empirical DR—where every parameter has clear biological or statistical meaning), through Grey Box interpretable ML (where feature contributions remain auditable), to Black Box deep neural networks (maximising predictive capacity at the cost of opacity).
-Frame this slide directly as a continuation of Part 1's spectrum (Slide 19). Remind the audience that Random Forest is already an interpretable ML method used here strictly as an exploratory audit—not yet a final predictive optimizer. Keep the rationale against Deep Learning grounded on objective scientific criteria (moderate tabular n = 216 + regulatory traceability under EFSA/OECD), and explicitly invite the bioinformatics/AI team to challenge this modelling choice during the closing discussion.
+Frame this slide directly as a continuation of Part 1's spectrum (Slide-19). Remind the audience that Random Forest is already an interpretable ML method used here strictly as an exploratory audit—not yet a final predictive optimizer. Keep the rationale against Deep Learning grounded on objective scientific criteria (moderate tabular n = 216 + regulatory traceability under EFSA/OECD), and explicitly invite the bioinformatics/AI team to challenge this modelling choice during the closing discussion.
 :::
 
 ## From Everyday Products to Freshwater Exposure {.smaller}
@@ -448,10 +448,7 @@ Runoff exposes **non-target aquatic organisms**, triggering **mandatory pre-mark
 :::
 
 ::: {.flex-col style="flex: 1.58;"}
-::: {.plot-placeholder style="padding: 12px;"}
-<div class="ph-path">assets/images/ws2/ws2_captan_eu_regulation.png</div>
-<p class="ph-caption"><strong>EU Regulatory Approval Example (Captan renewed until 2039)</strong><br><em>How does this regulatory process work?</em></p>
-:::
+![](assets/images/ws2/captan_eu_regulation.png){style="max-height: 280px; width: 85%; object-fit: contain;"} 
 :::
 
 :::
@@ -526,10 +523,8 @@ Compare $PEC$ vs. Effect threshold (risk ratio).
 
 Approval vs. Non-approval
 
-<div style="margin-top: 4px; background: #f8f9fa; border: 1.5px dashed #adb5bd; border-radius: 5px; padding: 5px 6px; font-size: 0.78em;">
-<span style="font-family: monospace; color: #005a8c; font-weight: 600;">ws2_captan_eu_regulation.png</span><br>
-<em>Captan renewed until 2039</em>
-</div>
+![](assets/images/ws2/captan_eu_regulation.png){style="max-height: 125px; width: 100%; object-fit: contain;"}
+<em>Captan approved until 2039</em>
 :::
 
 :::
@@ -557,7 +552,7 @@ Walk cleanly through the flowchart: Problem Formulation picks up the agricultura
 - **$>350,000$** registered chemicals globally.
 - **$19,670$** substances mapped across EU legal frameworks.
 - **$1,474$** PPPs listed in the EU pesticide database.
-- **$440,000$–$2.2\text{ million}$** fish and birds used annually in ecotoxicity testing ($>\$39\text{M/yr}$; Schür et al., 2025).
+- **$440,000$–$2.2\text{ million}$** fish and birds used annually in ecotoxicity testing ($>\$39\text{M/yr}$; [Schür et al., 2025](10.1016/j.comtox.2025.100367)).
 
 ::: {style="margin-top: 12px; padding-top: 10px; border-top: 1px solid #f1c0c0;"}
 This creates an urgent ethical (3Rs) and economic imperative for **Predictive Ecotoxicology**.
@@ -566,16 +561,13 @@ This creates an urgent ethical (3Rs) and economic imperative for **Predictive Ec
 :::
 
 ::: {.flex-col data-id="col-right"}
-::: {.plot-placeholder}
-<div class="ph-path">assets/images/ws2/ws2_chemicals_scale.png</div>
-<p class="ph-caption"><strong>EU Chemical Regulations &amp; Substance Inventory Venn Diagram</strong></p>
-:::
+![](assets/images/ws2/chemicals_scale.png){style="max-height: 525px; width: 100%; object-fit: contain; margin-top: 8px;"}
 :::
 
 :::
 
 ::: {.ref-footer}
-Schür et al. (2025) — Global vertebrate usage and economic cost in ecotoxicity testing.
+[Schür et al., 2025](10.1016/j.comtox.2025.100367) - On the comparability between studies in predictive ecotoxicology. ·  [Andreassen, Rudén & Ågerstrand, 2024](10.2139/ssrn.5029574) - Mapping Chemicals Across EU's Legal Frameworks Towards a ‘One Substance, One Assessment’ Approach
 :::
 
 ::: {.notes}
@@ -599,16 +591,13 @@ EFSA recommends dynamic **TKTD** mechanistic models—specifically **GUTS** (Gen
 :::
 
 ::: {.flex-col data-id="col-right"}
-::: {.plot-placeholder}
-<div class="ph-path">assets/images/ws2/ws2_chemicals_scale.png</div>
-<p class="ph-caption"><strong>EU Chemical Regulations &amp; Substance Inventory Venn Diagram</strong></p>
-:::
+![](assets/images/ws2/chemicals_scale.png){style="max-height: 525px; width: 100%; object-fit: contain; margin-top: 8px;"}
 :::
 
 :::
 
 ::: {.ref-footer}
-[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377). Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. *EFSA Journal*, 16(8):5377.
+[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) - Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. *EFSA Journal*, 16(8):5377. · [Andreassen, Rudén & Ågerstrand, 2024](10.2139/ssrn.5029574) - Mapping Chemicals Across EU's Legal Frameworks.
 :::
 
 ::: {.notes}
@@ -646,7 +635,7 @@ Regulatory testing still depends on ~1980s **OECD Test Guidelines** built for st
 :::
 
 ::: {.ref-footer}
-[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) *EFSA Journal* 16(8):5377 · [Daniels et al. (2026)](https://doi.org/10.1093/inteam/vjaf113) *Integr. Environ. Assess. Manag.*
+[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) - EFSA Scientific Opinion 16(8):5377 · [Daniels et al. (2026)](https://doi.org/10.1093/inteam/vjaf113) - High time to update statistical guidance in ecotoxicology - a workshop synthesis on the revision of OECD document no. 54.
 :::
 
 ::: {.notes}
@@ -658,10 +647,7 @@ Here is the core tension: EFSA recommends dynamic mechanistic GUTS models, yet l
 ::: {.center-content style="padding-top: 10px;"}
 
 ::: {.box-grey data-id="preprint-card" style="width: 88%; padding: 18px 22px; display: flex; flex-direction: column; gap: 14px; text-align: left; margin-bottom: 0;"}
-::: {.plot-placeholder style="min-height: 290px;"}
-<div class="ph-path">assets/images/ws2/ws2_oecd_guts_preprint.png</div>
-<p class="ph-caption"><strong>Preprint Evidence:</strong> Calibrating GUTS on standard OECD Test Guideline datasets.</p>
-:::
+![](assets/images/ws2/oecd_guts_preprint.png){style="max-height: 330px; width: 100%; object-fit: contain; margin-top: 8px;"}
 
 ::: {style="font-size: 1.02em; line-height: 1.38; text-align: center; color: #212529;"}
 **Aside (Preprint):** GUTS can be calibrated on standard OECD datasets, yet the limitations and impact on dynamic parameter inference remain unquantified.
@@ -832,7 +818,7 @@ Specific experimental design features required to ensure **GUTS** **identifiabil
 :::
 
 ::: {.ref-footer}
-[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) *EFSA Journal* 16(8):5377 · [Jager &amp; Ashauer (2025)](https://leanpub.com/guts_book) *Modelling Survival under Chemical Stress (GUTS Book)*.
+[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) - Scientific Opinion · [Jager &amp; Ashauer (2025)](https://leanpub.com/guts_book) - Modelling Survival under Chemical Stress (GUTS Book).
 :::
 
 ::: {.notes}
@@ -989,7 +975,7 @@ Compute the **precision metrics** and visualise them by experimental design feat
 :::
 
 ::: {.ref-footer}
-[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). *Environ. Toxicol. Chem.*, 43(1), 197–209.
+[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data
 :::
 
 ::: {.notes}
@@ -1026,7 +1012,7 @@ Compute the **precision metrics** and visualise them by experimental design feat
 :::
 
 ::: {.ref-footer}
-[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). *Environ. Toxicol. Chem.*, 43(1), 197–209.
+[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data
 :::
 
 ::: {.notes}
@@ -1063,7 +1049,7 @@ Compute the **precision metrics** and visualise them by experimental design feat
 :::
 
 ::: {.ref-footer}
-[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). *Environ. Toxicol. Chem.*, 43(1), 197–209.
+[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data
 :::
 
 ::: {.notes}
@@ -1124,7 +1110,7 @@ Capture non-linear relationships and feature interactions.
 :::
 
 ::: {.ref-footer}
-[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). *Environ. Toxicol. Chem.*, 43(1), 197–209.
+[Bauer et al. (2024)](https://academic.oup.com/etc/article/43/1/197/7728569). - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data
 :::
 
 ::: {.notes}
@@ -1513,11 +1499,10 @@ Tie the left thumbnail directly back to the historical response surface gaps we 
 </ol>
 :::
 
-::: {.flex-col style="border-left: 2px dashed #ced4da; padding-left: 26px; justify-content: center;"}
-::: {.plot-placeholder style="min-height: 310px;"}
-<div class="ph-path">assets/images/ws2/ws2_repo_qr.png</div>
-<p class="ph-caption"><strong>Workshop Website &amp; Open Materials</strong><br>QR code &amp; repository link</p>
-:::
+::: {.flex-col style="border-left: 2px dashed #ced4da; padding-left: 26px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;"}
+![](assets/images/poster_qr.svg){style="max-height: 300px; width: auto; margin-bottom: 10px;"}
+
+*[Seminar Site & Contact](https://github.com/AnthonyFow/bioeenvis_ai_workshop)*
 :::
 
 :::
@@ -1573,7 +1558,7 @@ Leave this slide on screen for the 15-minute open discussion. Prompt both groups
 ::: {.center-content style="color: #ffffff; justify-content: center; gap: 36px;"}
 
 <div style="font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-size: 2.8em; font-weight: 700; color: #ffffff; letter-spacing: -0.01em;">
-Thank you &amp; Questions
+Thank you &amp; Questions?
 </div>
 
 <div style="font-size: 0.95em; color: #e9ecef; margin-top: -18px;">
@@ -1586,12 +1571,6 @@ FR BioEEnViS Knowledge-Sharing Seminar · LBBE / INRAE · December 16, 2026
 </div>
 <div style="flex: 1; display: flex; justify-content: center;">
 <img src="assets/images/logos/INRAE_LOGO.png" style="max-height: 95px; max-width: 240px; object-fit: contain;" alt="INRAE Logo">
-</div>
-<div style="flex: 1; display: flex; justify-content: center;">
-<div style="border: 2px dashed rgba(255,255,255,0.55); border-radius: 6px; padding: 14px 18px; color: #e9ecef; font-size: 0.65em; text-align: center; min-width: 210px;">
-<div style="font-family: monospace; margin-bottom: 4px;">assets/images/logos/BIOEENVIS_LOGO.png</div>
-<div>FR BioEEnViS Logo</div>
-</div>
 </div>
 </div>
 

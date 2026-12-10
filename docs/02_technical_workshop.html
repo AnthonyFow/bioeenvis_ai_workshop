@@ -695,7 +695,7 @@ Positioning this case study along Part 1’s modelling spectrum: coupling ecotox
 </div>
 </div>
 <aside class="notes">
-<p>20-second orientation for newcomers joining only for Part 2: this spectrum runs from White Box models (explicit domain equations—here mechanistic GUTS and empirical DR—where every parameter has clear biological or statistical meaning), through Grey Box interpretable ML (where feature contributions remain auditable), to Black Box deep neural networks (maximising predictive capacity at the cost of opacity). Frame this slide directly as a continuation of Part 1’s spectrum (Slide 19). Remind the audience that Random Forest is already an interpretable ML method used here strictly as an exploratory audit—not yet a final predictive optimizer. Keep the rationale against Deep Learning grounded on objective scientific criteria (moderate tabular n = 216 + regulatory traceability under EFSA/OECD), and explicitly invite the bioinformatics/AI team to challenge this modelling choice during the closing discussion.</p>
+<p>20-second orientation for newcomers joining only for Part 2: this spectrum runs from White Box models (explicit domain equations—here mechanistic GUTS and empirical DR—where every parameter has clear biological or statistical meaning), through Grey Box interpretable ML (where feature contributions remain auditable), to Black Box deep neural networks (maximising predictive capacity at the cost of opacity). Frame this slide directly as a continuation of Part 1’s spectrum (Slide-19). Remind the audience that Random Forest is already an interpretable ML method used here strictly as an exploratory audit—not yet a final predictive optimizer. Keep the rationale against Deep Learning grounded on objective scientific criteria (moderate tabular n = 216 + regulatory traceability under EFSA/OECD), and explicitly invite the bioinformatics/AI team to challenge this modelling choice during the closing discussion.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -745,14 +745,7 @@ Regulatory context for non-ecotoxicologists: tracing everyday agricultural produ
 <p><em>Everyday agricultural use</em></p>
 </div>
 <div class="flex-col" style="flex: 1.58;">
-<div class="plot-placeholder" style="padding: 12px;">
-<div class="ph-path">
-assets/images/ws2/ws2_captan_eu_regulation.png
-</div>
-<p class="ph-caption">
-<strong>EU Regulatory Approval Example (Captan renewed until 2039)</strong><br><em>How does this regulatory process work?</em>
-</p>
-</div>
+<p><img data-src="assets/images/ws2/captan_eu_regulation.png" style="max-height: 280px; width: 85%; object-fit: contain;"></p>
 </div>
 </div>
 </div>
@@ -823,9 +816,7 @@ Agricultural PPP runoff &amp; fish
 🧴 &nbsp;|&nbsp; 🐟 ✓ / ☠️ ✗
 </div>
 <p>Approval vs.&nbsp;Non-approval</p>
-<div style="margin-top: 4px; background: #f8f9fa; border: 1.5px dashed #adb5bd; border-radius: 5px; padding: 5px 6px; font-size: 0.78em;">
-<p><span style="font-family: monospace; color: #005a8c; font-weight: 600;">ws2_captan_eu_regulation.png</span><br> <em>Captan renewed until 2039</em></p>
-</div>
+<p><img data-src="assets/images/ws2/captan_eu_regulation.png" style="max-height: 125px; width: 100%; object-fit: contain;"> <em>Captan approved until 2039</em></p>
 </div>
 </div>
 <div class="fragment" data-fragment-index="4">
@@ -860,7 +851,7 @@ Beyond PPPs: why testing every chemical experimentally is neither scalable nor e
 <li><strong><span class="math inline">\(&gt;350,000\)</span></strong> registered chemicals globally.</li>
 <li><strong><span class="math inline">\(19,670\)</span></strong> substances mapped across EU legal frameworks.</li>
 <li><strong><span class="math inline">\(1,474\)</span></strong> PPPs listed in the EU pesticide database.</li>
-<li><strong><span class="math inline">\(440,000\)</span>–<span class="math inline">\(2.2\text{ million}\)</span></strong> fish and birds used annually in ecotoxicity testing (<span class="math inline">\(&gt;\$39\text{M/yr}\)</span>; Schür et al., 2025).</li>
+<li><strong><span class="math inline">\(440,000\)</span>–<span class="math inline">\(2.2\text{ million}\)</span></strong> fish and birds used annually in ecotoxicity testing (<span class="math inline">\(&gt;\$39\text{M/yr}\)</span>; <a href="10.1016/j.comtox.2025.100367">Schür et al., 2025</a>).</li>
 </ul>
 <div style="margin-top: 12px; padding-top: 10px; border-top: 1px solid #f1c0c0;">
 <p>This creates an urgent ethical (3Rs) and economic imperative for <strong>Predictive Ecotoxicology</strong>.</p>
@@ -868,18 +859,11 @@ Beyond PPPs: why testing every chemical experimentally is neither scalable nor e
 </div>
 </div>
 <div class="flex-col" data-id="col-right">
-<div class="plot-placeholder">
-<div class="ph-path">
-assets/images/ws2/ws2_chemicals_scale.png
-</div>
-<p class="ph-caption">
-<strong>EU Chemical Regulations &amp; Substance Inventory Venn Diagram</strong>
-</p>
-</div>
+<p><img data-src="assets/images/ws2/chemicals_scale.png" style="max-height: 525px; width: 100%; object-fit: contain; margin-top: 8px;"></p>
 </div>
 </div>
 <div class="ref-footer">
-<p>Schür et al.&nbsp;(2025) — Global vertebrate usage and economic cost in ecotoxicity testing.</p>
+<p><a href="10.1016/j.comtox.2025.100367">Schür et al., 2025</a> - On the comparability between studies in predictive ecotoxicology. · <a href="10.2139/ssrn.5029574">Andreassen, Rudén &amp; Ågerstrand, 2024</a> - Mapping Chemicals Across EU’s Legal Frameworks Towards a ‘One Substance, One Assessment’ Approach</p>
 </div>
 <aside class="notes">
 <p>This slide provides the ethical and practical motivation: brute-force experimental testing cannot cover the chemical universe, so predictive ecotoxicological models must extract maximum reliable information from every animal test performed.</p>
@@ -908,18 +892,11 @@ assets/images/ws2/ws2_chemicals_scale.png
 </div>
 </div>
 <div class="flex-col" data-id="col-right">
-<div class="plot-placeholder">
-<div class="ph-path">
-assets/images/ws2/ws2_chemicals_scale.png
-</div>
-<p class="ph-caption">
-<strong>EU Chemical Regulations &amp; Substance Inventory Venn Diagram</strong>
-</p>
-</div>
+<p><img data-src="assets/images/ws2/chemicals_scale.png" style="max-height: 525px; width: 100%; object-fit: contain; margin-top: 8px;"></p>
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://doi.org/10.2903/j.efsa.2018.5377">EFSA PPR Panel (2018)</a>. Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. <em>EFSA Journal</em>, 16(8):5377.</p>
+<p><a href="https://doi.org/10.2903/j.efsa.2018.5377">EFSA PPR Panel (2018)</a> - Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. <em>EFSA Journal</em>, 16(8):5377. · <a href="10.2139/ssrn.5029574">Andreassen, Rudén &amp; Ågerstrand, 2024</a> - Mapping Chemicals Across EU’s Legal Frameworks.</p>
 </div>
 <aside class="notes">
 <p>Introduce the 2018 EFSA regulatory shift toward dynamic mechanistic TKTD/GUTS models alongside the scale context before swapping the right column to reveal the legacy mismatch.</p>
@@ -958,7 +935,7 @@ assets/images/ws2/ws2_chemicals_scale.png
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://doi.org/10.2903/j.efsa.2018.5377">EFSA PPR Panel (2018)</a> <em>EFSA Journal</em> 16(8):5377 · <a href="https://doi.org/10.1093/inteam/vjaf113">Daniels et al.&nbsp;(2026)</a> <em>Integr. Environ. Assess. Manag.</em></p>
+<p><a href="https://doi.org/10.2903/j.efsa.2018.5377">EFSA PPR Panel (2018)</a> - EFSA Scientific Opinion 16(8):5377 · <a href="https://doi.org/10.1093/inteam/vjaf113">Daniels et al.&nbsp;(2026)</a> - High time to update statistical guidance in ecotoxicology - a workshop synthesis on the revision of OECD document no. 54.</p>
 </div>
 <aside class="notes">
 <p>Here is the core tension: EFSA recommends dynamic mechanistic GUTS models, yet laboratory datasets still originate from ~1980s OECD Test Guidelines designed for static 96-hour empirical Dose-Response endpoints.</p>
@@ -978,14 +955,7 @@ assets/images/ws2/ws2_chemicals_scale.png
 <h2 data-id="quarto-animate-title">EFSA Shift vs.&nbsp;The Historical Regulatory Mismatch</h2>
 <div class="center-content" style="padding-top: 10px;">
 <div class="box-grey" data-id="preprint-card" style="width: 88%; padding: 18px 22px; display: flex; flex-direction: column; gap: 14px; text-align: left; margin-bottom: 0;">
-<div class="plot-placeholder" style="min-height: 290px;">
-<div class="ph-path">
-assets/images/ws2/ws2_oecd_guts_preprint.png
-</div>
-<p class="ph-caption">
-<strong>Preprint Evidence:</strong> Calibrating GUTS on standard OECD Test Guideline datasets.
-</p>
-</div>
+<p><img data-src="assets/images/ws2/oecd_guts_preprint.png" style="max-height: 330px; width: 100%; object-fit: contain; margin-top: 8px;"></p>
 <div style="font-size: 1.02em; line-height: 1.38; text-align: center; color: #212529;">
 <p><strong>Aside (Preprint):</strong> GUTS can be calibrated on standard OECD datasets, yet the limitations and impact on dynamic parameter inference remain unquantified.</p>
 </div>
@@ -1227,7 +1197,7 @@ Accompanies <span class="math inline">\(\mathbf{N}\)</span> &amp; <span class="m
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://doi.org/10.2903/j.efsa.2018.5377">EFSA PPR Panel (2018)</a> <em>EFSA Journal</em> 16(8):5377 · <a href="https://leanpub.com/guts_book">Jager &amp; Ashauer (2025)</a> <em>Modelling Survival under Chemical Stress (GUTS Book)</em>.</p>
+<p><a href="https://doi.org/10.2903/j.efsa.2018.5377">EFSA PPR Panel (2018)</a> - Scientific Opinion · <a href="https://leanpub.com/guts_book">Jager &amp; Ashauer (2025)</a> - Modelling Survival under Chemical Stress (GUTS Book).</p>
 </div>
 <aside class="notes">
 <p>Pace carefully here and point directly to the tracking pill: we are now categorising E across all 216 datasets. Contrast the two baselines clearly—traditional OECD guidelines built around empirical DR endpoints versus specific design requirements needed for GUTS identifiability.</p>
@@ -1407,7 +1377,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. <em>Environ. Toxicol. Chem.</em>, 43(1), 197–209.</p>
+<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data</p>
 </div>
 <aside class="notes">
 <p>Pause to define CV and PUI clearly (tracking pill: summarising precision Y_θ across E). Note that background mortality (h_b) in GUTS and upper survival limit (d) in DR were fitted by the models, but intentionally excluded from the precision metrics shown here.</p>
@@ -1448,7 +1418,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. <em>Environ. Toxicol. Chem.</em>, 43(1), 197–209.</p>
+<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data</p>
 </div>
 <aside class="notes">
 <p>Maintain steady pacing through the visual aggregation across datasets (tracking pill: Y_θ across E). Note that background mortality (h_b) in GUTS and upper survival limit (d) in DR were fitted by the models, but intentionally excluded from the precision metrics shown here.</p>
@@ -1489,7 +1459,7 @@ In regulatory ecotoxicology, black-box AI faces justified skepticism. Every step
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. <em>Environ. Toxicol. Chem.</em>, 43(1), 197–209.</p>
+<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data</p>
 </div>
 <aside class="notes">
 <p>Close the 6-step descriptive sequence by connecting the summarised precision matrix back to the tracking pill (Y_θ across E). Note that background mortality (h_b) in GUTS and upper survival limit (d) in DR were fitted by the models, but intentionally excluded from the precision metrics shown here.</p>
@@ -1549,7 +1519,7 @@ Insight 3 from Part 1 in action: exhaust classical statistical methods before in
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. <em>Environ. Toxicol. Chem.</em>, 43(1), 197–209.</p>
+<p><a href="https://academic.oup.com/etc/article/43/1/197/7728569">Bauer et al.&nbsp;(2024)</a>. - A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data</p>
 </div>
 <aside class="notes">
 <p>Point explicitly to the tracking pill (mapping E -&gt; X and N -&gt; θ -&gt; Y_θ) and pace slowly through this 4-step analytical ladder. It operationalises Insight 3 from Part 1: we do not jump straight to ML, but systematically document descriptive summaries, rank correlations (Spearman), and linear multivariate models (RDA) before invoking Random Forests.</p>
@@ -2022,15 +1992,9 @@ Bridging retrospective gaps to prospective design optimisation across synthetic 
 </li>
 </ol>
 </div>
-<div class="flex-col" style="border-left: 2px dashed #ced4da; padding-left: 26px; justify-content: center;">
-<div class="plot-placeholder" style="min-height: 310px;">
-<div class="ph-path">
-assets/images/ws2/ws2_repo_qr.png
-</div>
-<p class="ph-caption">
-<strong>Workshop Website &amp; Open Materials</strong><br>QR code &amp; repository link
-</p>
-</div>
+<div class="flex-col" style="border-left: 2px dashed #ced4da; padding-left: 26px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+<p><img data-src="assets/images/poster_qr.svg" style="max-height: 300px; width: auto; margin-bottom: 10px;"></p>
+<p><em><a href="https://github.com/AnthonyFow/bioeenvis_ai_workshop">Seminar Site &amp; Contact</a></em></p>
 </div>
 </div>
 <aside class="notes">
@@ -2089,7 +2053,7 @@ Moving from our Proof-of-Concept to the extended Stage 1 + Stage 2 pipeline and 
 <h2></h2>
 <div class="center-content" style="color: #ffffff; justify-content: center; gap: 36px;">
 <div style="font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; font-size: 2.8em; font-weight: 700; color: #ffffff; letter-spacing: -0.01em;">
-<p>Thank you &amp; Questions</p>
+<p>Thank you &amp; Questions?</p>
 </div>
 <div style="font-size: 0.95em; color: #e9ecef; margin-top: -18px;">
 <p>FR BioEEnViS Knowledge-Sharing Seminar · LBBE / INRAE · December 16, 2026</p>
@@ -2100,16 +2064,6 @@ Moving from our Proof-of-Concept to the extended Stage 1 + Stage 2 pipeline and 
 </div>
 <div style="flex: 1; display: flex; justify-content: center;">
 <p><img src="assets/images/logos/INRAE_LOGO.png" style="max-height: 95px; max-width: 240px; object-fit: contain;" alt="INRAE Logo"></p>
-</div>
-<div style="flex: 1; display: flex; justify-content: center;">
-<div style="border: 2px dashed rgba(255,255,255,0.55); border-radius: 6px; padding: 14px 18px; color: #e9ecef; font-size: 0.65em; text-align: center; min-width: 210px;">
-<div style="font-family: monospace; margin-bottom: 4px;">
-assets/images/logos/BIOEENVIS_LOGO.png
-</div>
-<div>
-FR BioEEnViS Logo
-</div>
-</div>
 </div>
 </div>
 </div>

@@ -28,7 +28,7 @@ This knowledge-sharing seminar is a restitution of the FRB-CESAB intensive train
 | Time (CET) | Session | Materials |
 | :--- | :--- | :--- |
 | **09:30 – 10:30** | **Part 1 — AI Philosophy, Taxonomy & ML Foundations** | [Open WS1 Slides](01_philosophy_seminar.html) |
-| **10:30 – 10:45** | *Coffee Break* | — |
+| **10:30 – 10:45** | *Break* | — |
 | **10:45 – 11:45** | **Part 2 — Applied ML Case Study in Ecotoxicology & Inter-Team Discussion** | [Open WS2 Slides](02_technical_workshop.html) |
 | **Ongoing** | **Curated Sources & Further Reading** | [Open References](03_references.html) |
 
