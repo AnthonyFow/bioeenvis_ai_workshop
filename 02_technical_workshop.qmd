@@ -1505,7 +1505,7 @@ Tie the left thumbnail directly back to the historical response surface gaps we 
 ::: {.flex-col style="border-left: 2px dashed #ced4da; padding-left: 26px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;"}
 ![](assets/images/poster_qr.svg){style="max-height: 300px; width: auto; margin-bottom: 10px;"}
 
-*[Seminar Site & Contact](https://github.com/AnthonyFow/bioeenvis_ai_workshop)*
+*[Seminar Site & Contact](https://anthonyfow.github.io/bioeenvis_ai_workshop/)*
 :::
 
 :::
@@ -1580,5 +1580,5 @@ FR BioEEnViS Knowledge-Sharing Seminar · LBBE / INRAE · December 16, 2026
 :::
 
 ::: {.footer}
-[Built with [Quarto](https://quarto.org) · DOI: [10.5281/zenodo.25234390](https://doi.org/10.5281/zenodo.25234390)]{style="color: #e9ecef;"}
+[Built with [Quarto](https://quarto.org) · DOI: [10.5281/zenodo.25234389](https://doi.org/10.5281/zenodo.25234389)]{style="color: #e9ecef;"}
 :::

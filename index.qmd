@@ -33,4 +33,4 @@ Source repository: [github.com/AnthonyFow/bioeenvis_ai_workshop](https://github.
 
 - **Part 1 (WS1) Attribution:** Conceptual frameworks and ML foundations synthesize the FRB-CESAB course *AI for Ecologists: A Toolkit* (Blondel et al., 2026; <https://ai-ecol.github.io/>).
 - **Part 2 (WS2) Attribution:** Original doctoral research on GUTS/DR experimental design auditing. Please cite this repository (`CITATION.cff`) when referencing Part 2 methods or preliminary results.
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25234390.svg)](https://doi.org/10.5281/zenodo.25234390)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25234389.svg)](https://doi.org/10.5281/zenodo.25234389)

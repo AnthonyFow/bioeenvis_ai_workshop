@@ -1233,7 +1233,7 @@ Breiman, L. (2001). Statistical modelling: The two cultures. *Statistical Scienc
 
 ::: {style="text-align: center;"}
 ![](assets/images/poster_qr.svg){width="200px" style="display: block; margin: 0 auto 8px auto;"}
-*[Seminar Site & Contact](https://github.com/AnthonyFow/bioeenvis_ai_workshop)*
+*[Seminar Site & Contact](https://anthonyfow.github.io/bioeenvis_ai_workshop/)*
 :::
 
 :::
