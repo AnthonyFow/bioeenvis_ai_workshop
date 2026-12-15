@@ -681,8 +681,8 @@ Positioning this case study along Part 1’s modelling spectrum: coupling ecotox
 <div class="fragment">
 <div class="flex-row" style="gap: 16px;">
 <div class="flex-col box-grey" style="margin-bottom: 0;">
-<p><span class="card-title" style="font-size: 0.98em; color: #005a8c; margin-bottom: 5px;">1. Tabular Data Regime (<span class="math inline">\(n = 216\)</span>)</span></p>
-<p>Tree ensembles limit overfitting compared to deep architectures.</p>
+<p><span class="card-title" style="font-size: 0.98em; color: #005a8c; margin-bottom: 5px;">1. Moderate Tabular Sample (<span class="math inline">\(n = 216\)</span>; <span class="math inline">\(112\text{--}114\)</span> audited)</span></p>
+<p>Structured tables with limited <span class="math inline">\(n\)</span> suit tree ensembles better than deep neural networks, reducing overfitting risk.</p>
 </div>
 <div class="flex-col box-grey" style="margin-bottom: 0;">
 <p><span class="card-title" style="font-size: 0.98em; color: #005a8c; margin-bottom: 5px;">2. Regulatory Traceability (EFSA / OECD)</span></p>
@@ -863,10 +863,10 @@ Beyond PPPs: why testing every chemical experimentally is neither scalable nor e
 </div>
 </div>
 <div class="ref-footer">
-<p><a href="10.1016/j.comtox.2025.100367">Schür et al., 2025</a> - On the comparability between studies in predictive ecotoxicology. · <a href="10.2139/ssrn.5029574">Andreassen, Rudén &amp; Ågerstrand, 2024</a> - Mapping Chemicals Across EU’s Legal Frameworks Towards a ‘One Substance, One Assessment’ Approach</p>
+<p><a href="https://doi.org/10.1016/j.comtox.2025.100367">Schür et al., 2025</a> - On the comparability between studies in predictive ecotoxicology. · <a href="https://doi.org/10.2139/ssrn.5029574">Andreassen, Rudén &amp; Ågerstrand, 2024</a> - Mapping Chemicals Across EU’s Legal Frameworks Towards a ‘One Substance, One Assessment’ Approach.</p>
 </div>
 <aside class="notes">
-<p>This slide provides the ethical and practical motivation: brute-force experimental testing cannot cover the chemical universe, so predictive ecotoxicological models must extract maximum reliable information from every animal test performed.</p>
+<p>This slide provides the ethical and practical motivation: exhaustive experimental testing cannot cover the chemical universe, so predictive ecotoxicological models must extract maximum reliable information from every animal test performed.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1681,8 +1681,8 @@ extended_hours
           display:block!important;
       }</style></aside>
 </section>
-<section id="steps-2-3-univariate-multivariate-hitting-the-linear-ceiling" class="slide level2 smaller">
-<h2>Steps 2 &amp; 3 (Univariate &amp; Multivariate): Hitting the Linear Ceiling</h2>
+<section id="steps-2-3-univariate-multivariate" class="slide level2 smaller">
+<h2>Steps 2 &amp; 3 (Univariate &amp; Multivariate)</h2>
 <div class="track-pill">
 <p>Tracking <span class="math inline">\(\mathcal{D} = \{\mathbf{N}, \mathbf{E}\}\)</span> · Auditing <span class="math inline">\(Y_{\theta} \sim X(\mathbf{E})\)</span></p>
 </div>
@@ -1736,7 +1736,7 @@ extended_hours
 </ul>
 </div>
 <div class="box-grey" style="padding: 8px 12px; font-size: 0.66em; margin-bottom: 0; color: #495057;">
-<p><strong>Model sanity check (OOB <span class="math inline">\(R^2\)</span> on global <code>PUI</code>, <span class="math inline">\(n = 112\text{--}114\)</span>):</strong><br> GUTS-IT: <strong>68.4%</strong> | DR: <strong>40.6%</strong> | GUTS-SD: <strong>24.5%</strong><br> <em>(Confirms real non-linear signal behind <code>%IncMSE</code> on <code>PUI</code>; individual <code>cv_*</code> ratios exhibit numerical instability near <span class="math inline">\(\log_{10}(\theta)\approx 0\)</span>.)</em></p>
+<p><strong>Model sanity check (OOB <span class="math inline">\(R^2\)</span> on global <code>PUI</code>, <span class="math inline">\(n = 112\text{--}114\)</span>):</strong><br> GUTS-IT: <strong>68.4%</strong> | DR: <strong>40.6%</strong> | GUTS-SD: <strong>24.5%</strong><br> <em>(Confirms predictive signal on <code>PUI</code>—strong for GUTS-IT, moderate for DR, modest for GUTS-SD; individual <code>cv_*</code> ratios show numerical instability near <span class="math inline">\(\log_{10}(\theta)\approx 0\)</span>.)</em></p>
 </div>
 </div>
 <div class="flex-col flex-2" style="flex: 1.55;">
@@ -1744,7 +1744,7 @@ extended_hours
 </div>
 </div>
 <aside class="notes">
-<p>Point to the tracking pill (Auditing Y_θ ~ X(E)) and pace deliberately through the two methodological safeguards: 1. %IncMSE stands for Percentage Increase in Mean Squared Error and is a permutation-based feature importance metric, NOT a standalone accuracy metric. 2. Before interpreting %IncMSE rankings, we audited Out-Of-Bag (OOB) predictive performance so we do not interpret noise. On the global precision index (PUI), OOB R-squared reaches 68.4% for GUTS-IT, 40.6% for DR, and 24.5% for GUTS-SD (n = 112–114), confirming genuine signal. 3. Auditing OOB R-squared on individual parameter CVs also caught a mathematical artifact: dividing log10 interval width by |log10(median)| explodes whenever a parameter median is close to 1 (log10 ≈ 0), producing extreme outliers (up to 316x the median) and negative OOB R-squared. For the next iteration, individual parameters will use direct log10 widths or GoK instead of this ratio.</p>
+<p>Point to the tracking pill (Auditing Y_θ ~ X(E)) and walk through the slide in this exact order: 1. Simple explanation of %IncMSE (“scrambling”): First, the Random Forest predicts PUI and we record its baseline error (MSE_base). Then we take one design feature (e.g., num_timepoints) and randomly scramble its values across datasets—breaking its true link to PUI—and re-predict. If prediction error jumps strongly (high %IncMSE), that feature was crucial; if error barely moves, it was uninformative. %IncMSE is strictly a feature-importance metric, NOT a model-accuracy score. 2. Model sanity check FIRST (bottom-left box): You can compute %IncMSE even on a model fitting pure noise, so we audit Out-Of-Bag (OOB) R-squared—variance explained on the ~37% of datasets unseen by each tree. Why n = 112–114? From our ~115 Trout+Daphnia subset, 1–3 datasets lacked valid fits/PUI depending on the model. 3. Honest nuance on the signal: Remember RDA hit a ~25% linear ceiling. On global PUI, RF clearly exceeds that ceiling for GUTS-IT (68.4%) and DR (40.6%), while GUTS-SD remains modest (24.5%)—confirming genuine signal without overclaiming uniform non-linear gains across all three models. 4. Numerical instability in individual cv_* ratios: Computing individual parameter CVs as log10 interval width divided by |log10(median)| explodes whenever a parameter median is near 1 (log10 ≈ 0), creating extreme outliers and negative OOB R-squared. That is why we interpret global PUI here and will replace that ratio with direct log10 widths or GoK in the next iteration. 5. Finally, point to the right-hand plot: Maximum Mortality Delta and Number of Time Points consistently rank high across models, while DR relies heavily on Partial Effect Concentrations.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1947,7 +1947,7 @@ Bridging retrospective gaps to prospective design optimisation across synthetic 
 </div>
 <div class="wf-loop fragment">
 <p><span class="card-title" style="font-size: 0.94em; color: #7b1fa2; margin-bottom: 3px;"><span class="math inline">\(\hookleftarrow\)</span> Perspective: Iterative Bayesian Active Learning (Baudrot &amp; Charles, 2018)</span></p>
-<p><strong>Feedback loop (<code>Stage 2</code> <span class="math inline">\(\rightarrow\)</span> <code>Synthetic Designs</code> <span class="math inline">\(\mathbf{E}_i\)</span>):</strong> Stage 2 acts as a fast surrogate to propose the next most informative experimental design <span class="math inline">\(\mathbf{E}^*\)</span> that maximizes parameter uncertainty reduction under 3Rs constraints—avoiding brute-force MCMC across thousands of uninformative protocols.</p>
+<p><strong>Feedback loop (<code>Stage 2</code> <span class="math inline">\(\rightarrow\)</span> <code>Synthetic Designs</code> <span class="math inline">\(\mathbf{E}_i\)</span>):</strong> Stage 2 acts as a fast surrogate to propose the next most informative experimental design <span class="math inline">\(\mathbf{E}^*\)</span> that maximizes parameter uncertainty reduction under 3Rs constraints, reducing MCMC runs across uninformative protocols.</p>
 </div>
 <div class="flex-row" style="gap: 18px; margin-top: 6px;">
 <div class="flex-col box-grey" style="margin-bottom: 0; padding: 7px 12px; font-size: 0.74em;">

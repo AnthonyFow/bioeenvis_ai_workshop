@@ -9,7 +9,7 @@ format:
     toc: true
 ---
 
-This page compiles all peer-reviewed articles, preprints, institutional frameworks, reports, and multimedia lectures cited or used as conceptual inspiration during **Part 1 (Philosophy, Taxonomy & ML Foundations)**. References for **Part 2 (Technical Case Study)** will be added alongside the Session 2 slides.
+This page compiles all peer-reviewed articles, preprints, institutional frameworks, reports, and multimedia lectures cited or used as conceptual inspiration across **Part 1 (Philosophy, Taxonomy & ML Foundations)** and **Part 2 (Beyond Standardised Guidelines — Technical Case Study)**.
 
 ---
 
@@ -39,6 +39,18 @@ This page compiles all peer-reviewed articles, preprints, institutional framewor
 *   **Breiman, L. (2001).** Statistical modeling: The two cultures. *Statistical Science*, 16(3), 199–231. <https://doi.org/10.1214/ss/1009213726>
 *   **Rudin, C. (2019).** Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. *Nature Machine Intelligence*, 1, 206–215. <https://doi.org/10.1038/s42256-019-0048-x>
 *   **The Nobel Prize in Chemistry (2024).** Press release: Computational protein design and protein structure prediction (AlphaFold). <https://www.nobelprize.org/prizes/chemistry/2024/press-release/>
+
+---
+
+## Part 2: Ecotoxicology, Regulatory Frameworks & GUTS/DR Modelling
+
+*   **Andreassen, Rudén, & Ågerstrand (2024).** *Mapping Chemicals Across EU's Legal Frameworks Towards a 'One Substance, One Assessment' Approach.* SSRN. <https://doi.org/10.2139/ssrn.5029574>
+*   **Baudrot, V., & Charles, S. (2018).** *Robust implementation of TKTD models with Bayesian inference and towards active learning for experimental design.* SETAC Europe 28th Annual Meeting, Rome, Italy.
+*   **Bauer et al. (2024).** A Toxicokinetic–Toxicodynamic Modeling Workflow Assessing the Quality of Input Mortality Data. *Environmental Toxicology and Chemistry*, 43(1), 197–209. <https://academic.oup.com/etc/article/43/1/197/7728569>
+*   **Daniels et al. (2026).** High time to update statistical guidance in ecotoxicology — a workshop synthesis on the revision of OECD document no. 54. *Integrated Environmental Assessment and Management*. <https://doi.org/10.1093/inteam/vjaf113>
+*   **EFSA PPR Panel (2018).** Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. *EFSA Journal*, 16(8), 5377. <https://doi.org/10.2903/j.efsa.2018.5377>
+*   **Jager, T., & Ashauer, R. (2025).** *Modelling Survival under Chemical Stress: A Comprehensive Guide to the GUTS Framework.* Leanpub. <https://leanpub.com/guts_book>
+*   **Schür et al. (2025).** On the comparability between studies in predictive ecotoxicology. *Computational Toxicology*. <https://doi.org/10.1016/j.comtox.2025.100367>
 
 ---
 

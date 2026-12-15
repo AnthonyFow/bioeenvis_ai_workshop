@@ -3,16 +3,8 @@ title: "Let's Talk About AI"
 subtitle: "FR BioEEnViS Knowledge-Sharing Seminar · LBBE & INRAE"
 format:
   html:
-    theme:
-      - cosmo
-      - assets/css/custom.scss
     toc: false
 ---
-
-::: {.callout-note}
-## Work in Progress
-These workshop materials and slide decks are currently under active development ahead of the seminar on **December 16, 2026**. Content, preliminary results, and references will be updated progressively.
-:::
 
 ## Overview
 
@@ -21,7 +13,8 @@ This knowledge-sharing seminar is a restitution of the FRB-CESAB intensive train
 - **Date & Time:** Wednesday, December 16, 2026 · 09:30–11:45 CET
 - **Format:** Hybrid
 - **In-person:** Salle de formation Legay (3rd floor), LBBE – Université Claude Bernard Lyon 1
-- **Online (Visio):** <https://visio.numerique.gouv.fr/icm-tmlx-fvj> *(access code shared via the FR BioEEnViS announcement email)*
+- **Online (Visio):** <https://visio.numerique.gouv.fr/icm-tmlx-fvj> *(phone dial-in details shared via the FR BioEEnViS announcement email)*
+- **Official Event Page:** [FR BioEEnViS Seminar Announcement](https://bioeenvis.universite-lyon.fr/seminaire-let-s-talk-about-ai-epistemology-foundations-applied-machine-learning-in-ecotoxicology-430710.kjsp?RH=BIOEENVIS-FR)
 
 ## Program & Materials
 
@@ -32,8 +25,12 @@ This knowledge-sharing seminar is a restitution of the FRB-CESAB intensive train
 | **10:45 – 11:45** | **Part 2 — Applied ML Case Study in Ecotoxicology & Inter-Team Discussion** | [Open WS2 Slides](02_technical_workshop.html) |
 | **Ongoing** | **Curated Sources & Further Reading** | [Open References](03_references.html) |
 
-## Author & Credits
+## Author, Licensing & Citation
 
-**Anthony Fow Esteves** · PhD Researcher  
+**Anthony Fow Esteves** · PhD Researcher ([ORCID](https://orcid.org/0000-0002-9507-0225))  
 LBBE – Université Claude Bernard Lyon 1 (UMR CNRS 5558) | Ecotox – UR RiverLy (INRAE)  
-Source repository: [github.com/AnthonyFow/bioeenvis_ai_workshop](https://github.com/AnthonyFow/bioeenvis_ai_workshop) · Supported by **FR BioEEnViS**.
+Source repository: [github.com/AnthonyFow/bioeenvis_ai_workshop](https://github.com/AnthonyFow/bioeenvis_ai_workshop) · License: **CC-BY-4.0** · Supported by **FR BioEEnViS**.
+
+- **Part 1 (WS1) Attribution:** Conceptual frameworks and ML foundations synthesize the FRB-CESAB course *AI for Ecologists: A Toolkit* (Blondel et al., 2026; <https://ai-ecol.github.io/>).
+- **Part 2 (WS2) Attribution:** Original doctoral research on GUTS/DR experimental design auditing. Please cite this repository (`CITATION.cff`) when referencing Part 2 methods or preliminary results.
+<!-- INSERT ZENODO DOI BADGE HERE AFTER v1.0.0 RELEASE -->

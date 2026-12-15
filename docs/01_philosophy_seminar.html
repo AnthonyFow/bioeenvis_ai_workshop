@@ -856,6 +856,7 @@ December 16, 2026
 </div>
 <aside class="notes">
 <ul>
+<li><strong>Visual cue (10 sec):</strong> Tell the room explicitly: “Do not try to read the tiny sub-labels inside diagram A—just compare the overall nested boundaries across A, B, C, and D.”</li>
 <li><strong>Live facilitation (1–1.5 min; 30–45 sec debrief before clicking reveal):</strong> Switch tab to Slido Poll 2 (Multiple Choice, code #3791 5274) while participants pick A, B, C, or D. React directly to the live bar chart before clicking to reveal the teal strip:
 <ul>
 <li><em>If votes split across options:</em> “This split actually proves the point—even among scientists looking at the same diagrams, we gravitate toward different boundaries.”</li>
@@ -971,7 +972,7 @@ Explicit rules, ontologies, and constraint solving (e.g., protected-area design 
 <section id="my-initial-misconception-the-bio-inspired-paradox" class="slide level2 smaller">
 <h2>My Initial Misconception &amp; The Bio-Inspired Paradox</h2>
 <p><em>A brief synthesis of recent literature to raise awareness (not an exhaustive cognitive-neuroscience review).</em></p>
-<div style="text-align: center; font-size: 0.76em; font-weight: 600; color: #005a8c; margin-bottom: 6px;">
+<div style="text-align: center; font-size: 0.85em; font-weight: 600; color: #005a8c; margin-bottom: 6px;">
 <p>My initial misconception: assuming neural networks work like our brain — they are inspired by biology, <u>not</u> biologically grounded <em>(like a movie “based on true events”)</em>.</p>
 </div>
 <div class="flex-row" style="margin-top: 4px;">
@@ -1043,7 +1044,7 @@ Explicit rules, ontologies, and constraint solving (e.g., protected-area design 
 <p><strong>Artificial Neural Network</strong></p>
 <ul>
 <li><strong>Global backpropagation</strong> optimizing a mathematical loss function.</li>
-<li>Fast floating-point matrix multiplications; massive compute energy.</li>
+<li>Fast floating-point matrix multiplications; massive computation energy.</li>
 <li>Requires <strong>massive datasets</strong> to generalize.</li>
 </ul>
 </div>
@@ -1090,7 +1091,7 @@ Explicit rules, ontologies, and constraint solving (e.g., protected-area design 
 </div>
 </div>
 <div class="fragment box-red" data-fragment-index="3" style="margin-top: 8px; text-align: center; margin-bottom: 4px; padding: 10px 15px;">
-<p><strong>The Paradox:</strong> Tools loosely inspired by human cognition are increasingly used in ways that <strong>short-circuit the very biological process our brains need to learn</strong>.</p>
+<p><strong>The Paradox:</strong> Tools loosely inspired by human cognition are <strong>increasingly used</strong> in ways that <strong>short-circuit the very biological process our brains need to learn</strong>.</p>
 </div>
 <div class="ref-footer">
 <p>Conceptual inspiration: A. Andalman (<a href="https://www.youtube.com/watch?v=6b4KPGtu9c0">The Deep View, 2025</a>) · C. Simon (<a href="https://www.youtube.com/watch?v=I6PC8f8GRtU">AI Neuro Insight, 2025</a>) · A. Karpathy (<a href="https://www.youtube.com/watch?v=wkCx2Xmi8dg">Dwarkesh Clips, 2025</a>) · AlphaFold (<a href="https://www.nobelprize.org/prizes/chemistry/2024/press-release/">Nobel Prize in Chemistry, 2024</a>)</p>
@@ -1444,7 +1445,7 @@ Dimensionality reduction (PCA/UMAP) + <strong>Machine Learning</strong> <em>(whe
 <p><strong>Stage 2: Same Study Framed as Machine Learning</strong></p>
 <p><span class="math display">\[\text{Richness} \sim f(\text{50 chemical, climate, and land-use features})\]</span></p>
 <ul>
-<li><strong>Model:</strong> The algorithm mapping input features to predictions (stepping along Trees <span class="math inline">\(\rightarrow\)</span> Random Forests <span class="math inline">\(\rightarrow\)</span> SVMs <span class="math inline">\(\rightarrow\)</span> Neural Nets as needed).</li>
+<li><strong>Model:</strong> The algorithm maps input features to predictions (e.g.&nbsp;stepping along Trees <span class="math inline">\(\rightarrow\)</span> Random Forests <span class="math inline">\(\rightarrow\)</span> SVMs <span class="math inline">\(\rightarrow\)</span> Neural Nets as needed).</li>
 <li><strong>Loss Function:</strong> Quantifies prediction error to guide learning (e.g., MSE for continuous richness; Cross-Entropy for ecological status classes).</li>
 <li><strong>Solver:</strong> Iterative optimization procedure that adjusts weights to minimize the loss (e.g., gradient descent).</li>
 </ul>
@@ -1492,12 +1493,17 @@ Weights / Hyperparameters
 <ul>
 <li><strong>Spoken core (2 clicks):</strong>
 <ul>
-<li><em>Initial state:</em> Stay on the same 100-river-site richness study. Clarify explicitly that Stage 1 here is strictly an illustrative simple Bayesian regression example (not itself a mechanistic model) used to contrast low-dimensional statistical parameterization against high-dimensional ML weights: with a limited number of variables and explicit priors (a strictly positive Half-Normal prior on <span class="math inline">\(\sigma\)</span>, plus priors on <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>), slope <span class="math inline">\(a\)</span> carries a closer biological meaning. Walk briefly down the left-to-right translation dictionary below so biostatistics users recognize the parallel terms.</li>
-<li><em>Click 1 (Stage 2 ML framing):</em> At 50 non-linear features, ML is not magic—it breaks the problem into three explicit components: the <strong>Model</strong> (mapping features to predictions), the <strong>Loss Function</strong> (measuring error—MSE for continuous richness, Cross-Entropy for status classes), and the <strong>Solver</strong> (iteratively updating weights to minimize that loss).</li>
-<li><em>Click 2 (Red key difference bar):</em> Highlight the core scientific caveat—unlike statistical or potentially mechanistic parameters such as slope <span class="math inline">\(a\)</span>, ML weights optimize prediction and rarely carry direct biological meaning, which is why exhausting classical EDA comes first.</li>
+<li><em>Initial state:</em> Clarify that Stage 1 is strictly an illustrative simple Bayesian linear regression (not a mechanistic model) showing the jump from low-dimensional statistical parameterization to ML weights. With explicit priors (Half-Normal on <span class="math inline">\(\sigma &gt; 0\)</span>, plus priors on <span class="math inline">\(a, b\)</span>), slope <span class="math inline">\(a\)</span> carries a closer biological meaning. Walk briefly down the translation dictionary below.</li>
+<li><em>Click 1 (Stage 2 ML framing — keep definitions concrete):</em>
+<ul>
+<li><strong>Loss Function:</strong> The mathematical rule measuring how wrong predictions are. <em>River example:</em> if a site has 12 species and the model predicts 9, the error is 3; <strong>MSE</strong> averages those squared errors (<span class="math inline">\(3^2 = 9\)</span>). If classifying “good vs.&nbsp;degraded” river status, <strong>Cross-Entropy</strong> penalizes confident wrong classifications.</li>
+<li><strong>Solver:</strong> The iterative algorithm that adjusts model weights step by step to minimize that loss. <em>Example:</em> <strong>Gradient Descent</strong> moves downhill step by step along the steepest slope of the error surface until reaching a minimum.</li>
+<li><strong>Link to Bayesian Stage 1 (if asked):</strong> Minimizing MSE in linear regression is mathematically equivalent to Maximum Likelihood under Gaussian noise <span class="math inline">\(\mathcal{N}(\mu, \sigma)\)</span>, and ML regularization corresponds to imposing priors (MAP). The key difference is that full Bayesian inference estimates the entire <strong>posterior distribution</strong> (explicit parameter uncertainty), whereas a standard ML solver searches for a single weight set minimizing predictive loss.</li>
 </ul></li>
-<li><strong>Callback:</strong> Directly continues the river scenario from Slide 15 and maps onto the toolkit hierarchy from Slide 10.</li>
-<li><strong>Bridge:</strong> Now let’s pause for two minutes and apply this exact framing to a research question from your own work.</li>
+<li><em>Click 2 (Red key difference bar):</em> ML weights optimize prediction and rarely carry direct biological meaning—exhaust classical EDA first.</li>
+</ul></li>
+<li><strong>Callback:</strong> Continues the river study from Slide 15 and connects to Slide 10’s toolkit.</li>
+<li><strong>Bridge:</strong> Let’s apply this exact framing to a question from your own research.</li>
 </ul>
 <style type="text/css">
         span.MJX_Assistive_MathML {
@@ -1583,7 +1589,7 @@ How would you formulate one question from your own research as <span style="colo
 <div class="flex-row" style="margin-top: 6px;">
 <div class="flex-col">
 <div class="box-grey" style="height: 100%; margin-bottom: 0;">
-<p><strong>Data Modeling Culture</strong> <em>(Classical Statistics)</em></p>
+<p><strong>Data Modelling Culture</strong> <em>(Classical Statistics)</em></p>
 <ul>
 <li>Assumes data arise from a specified stochastic/mechanistic process (e.g., GLMMs, ODEs).</li>
 <li><strong>Primary goal:</strong> Parameter inference, uncertainty quantification, and causal interpretation.</li>
@@ -1597,7 +1603,7 @@ How would you formulate one question from your own research as <span style="colo
 </div>
 <div class="flex-col">
 <div class="box-teal" style="height: 100%; margin-bottom: 0;">
-<p><strong>Algorithmic Modeling Culture</strong> <em>(Machine Learning)</em></p>
+<p><strong>Algorithmic Modelling Culture</strong> <em>(Machine Learning)</em></p>
 <ul>
 <li>Treats the underlying data-generating mechanism as unknown or too complex to write analytically.</li>
 <li><strong>Primary goal:</strong> Out-of-sample predictive accuracy across high-dimensional, non-linear interactions.</li>
@@ -1628,18 +1634,18 @@ How would you formulate one question from your own research as <span style="colo
 <p><strong>A Pragmatic, Objective-Driven Choice:</strong> Interpretability is not a dogma—it is an explicit scientific decision. High-throughput screening (e.g., QSARs) may justify prioritizing accuracy; regulatory or mechanistic risk assessment demands explainability. Increasingly, <strong>hybrid pipelines</strong> combine both.</p>
 </div>
 <div class="ref-footer">
-<p>Breiman, L. (2001). Statistical modeling: The two cultures. <em>Statistical Science</em>, 16(3), 199–231. <a href="https://doi.org/10.1214/ss/1009213726">10.1214/ss/1009213726</a> · Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. <em>Nature Machine Intelligence</em>, 1, 206–215. <a href="https://doi.org/10.1038/s42256-019-0048-x">10.1038/s42256-019-0048-x</a></p>
+<p>Breiman, L. (2001). Statistical modelling: The two cultures. <em>Statistical Science</em>, 16(3), 199–231. <a href="https://doi.org/10.1214/ss/1009213726">10.1214/ss/1009213726</a> · Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. <em>Nature Machine Intelligence</em>, 1, 206–215. <a href="https://doi.org/10.1038/s42256-019-0048-x">10.1038/s42256-019-0048-x</a></p>
 </div>
 <aside class="notes">
 <ul>
 <li><strong>Spoken core (2 clicks):</strong>
 <ul>
-<li><em>Initial state:</em> Contrast Breiman’s two cultures—Data Modeling (explicit stochastic/mechanistic assumptions for inference) versus Algorithmic Modeling (treating the mechanism as unknown to maximize out-of-sample predictive accuracy).</li>
-<li><em>Click 1 (3-column Spectrum Bar):</em> Map our exact river study across the continuum alongside ecotoxicology: Stage 1’s River GLM and mechanistic GUTS ODEs sit in the White Box (transparent, directly defensible in regulation); Stage 2’s 50-variable Random Forest sits in the Grey Box (capturing non-linearities while auditing drivers); Stage 3’s Deep Neural Nets on satellite or acoustic river streams sit in the Black Box (high accuracy, harder to defend to regulators).</li>
+<li><em>Initial state:</em> Contrast Breiman’s two cultures—Data Modelling (explicit stochastic/mechanistic assumptions for inference) versus Algorithmic Modelling (treating the mechanism as unknown to maximize out-of-sample predictive accuracy).</li>
+<li><em>Click 1 (3-column Spectrum Bar):</em> Map our river study across the continuum: Stage 1’s River GLM and mechanistic GUTS ODEs sit in the White Box (transparent, defensible in regulation); Stage 2’s 50-variable Random Forest sits in the Grey Box (non-linear tabular audit). In the Black Box, <strong>Deep Neural Nets on river satellite/acoustic data</strong> is purely an illustrative example of unstructured inputs: unlike a GLM (few interpretable coefficients) or Random Forest (<code>if/else</code> splits on named columns), a DNN stacks many non-linear layers (<span class="math inline">\(\hat{y} = f_\theta(X)\)</span>) with thousands/millions of weights learning internal features directly from pixels or spectrograms—gaining predictive power at the cost of ecological opacity.</li>
 <li><em>Click 2 (Bottom Blue Box):</em> Emphasize pragmatism—interpretability is an objective-driven choice, not dogma. Connect directly to my PhD: because regulatory ecotoxicology requires mechanistic justification, my work deliberately operates in the White/Grey Box zone (GUTS + interpretable ML) rather than jumping to opaque Deep Learning.</li>
-</ul></li>
 <li><strong>Callback:</strong> Unifies the 3-stage river example (Slides 15–16) with the audience’s inference-vs-prediction choices (Slide 17).</li>
 <li><strong>Bridge:</strong> Let’s close the loop with our opening word cloud and preview how all four insights shaped Part 2.</li>
+</ul></li>
 </ul>
 <style type="text/css">
         span.MJX_Assistive_MathML {
@@ -1674,7 +1680,7 @@ How would you formulate one question from your own research as <span style="colo
 <ol type="1">
 <li><strong>Matched to the spectrum:</strong> Tabular ecotoxicology data + regulatory explainability requirement <span class="math inline">\(\rightarrow\)</span> kept <strong>mechanistic GUTS models</strong> at the core.</li>
 <li><strong>Exhausted classical statistics first:</strong> Descriptive &amp; linear multivariate audits before invoking ML.</li>
-<li><strong>Deployed interpretable ML as an auditable meta-model:</strong> Identifying which experimental design features govern parameter precision.</li>
+<li><strong>Towards an explainable ML as an auditable meta-model:</strong> Identifying which experimental design features govern parameter precision.</li>
 </ol>
 </div>
 </div>
