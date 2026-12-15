@@ -552,7 +552,7 @@ Walk cleanly through the flowchart: Problem Formulation picks up the agricultura
 - **$>350,000$** registered chemicals globally.
 - **$19,670$** substances mapped across EU legal frameworks.
 - **$1,474$** PPPs listed in the EU pesticide database.
-- **$440,000$–$2.2\text{ million}$** fish and birds used annually in ecotoxicity testing ($>\$39\text{M/yr}$; [Schür et al., 2025](10.1016/j.comtox.2025.100367)).
+- **$440,000$–$2.2\text{ million}$** fish and birds used annually in ecotoxicity testing ($>\$39\text{M/yr}$; [Schür et al., 2025](https://doi.org/10.1016/j.comtox.2025.100367)).
 
 ::: {style="margin-top: 12px; padding-top: 10px; border-top: 1px solid #f1c0c0;"}
 This creates an urgent ethical (3Rs) and economic imperative for **Predictive Ecotoxicology**.
@@ -598,7 +598,7 @@ EFSA recommends dynamic **TKTD** mechanistic models—specifically **GUTS** (Gen
 :::
 
 ::: {.ref-footer}
-[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) - Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. *EFSA Journal*, 16(8):5377. · [Andreassen, Rudén & Ågerstrand, 2024](10.2139/ssrn.5029574) - Mapping Chemicals Across EU's Legal Frameworks.
+[EFSA PPR Panel (2018)](https://doi.org/10.2903/j.efsa.2018.5377) - Scientific Opinion on the state of the art of Toxicokinetic/Toxicodynamic (TKTD) effect models for regulatory risk assessment of pesticides for aquatic organisms. *EFSA Journal*, 16(8):5377. · [Andreassen, Rudén & Ågerstrand, 2024](https://doi.org/10.2139/ssrn.5029574) - Mapping Chemicals Across EU's Legal Frameworks.
 :::
 
 ::: {.notes}

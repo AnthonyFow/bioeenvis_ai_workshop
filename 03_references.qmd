@@ -3,9 +3,6 @@ title: "References & Further Reading"
 subtitle: "Curated sources, frameworks, and complementary lectures for the FR BioEEnViS AI Restitution Workshop"
 format:
   html:
-    theme:
-      - cosmo
-      - assets/css/custom.scss
     toc: true
 ---
 

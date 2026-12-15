@@ -1,6 +1,10 @@
 cff-version: 1.2.0
 title: "Let's Talk About AI: Epistemology, Foundations & Applied Machine Learning in Ecotoxicology"
-message: "If you use or reference these slides or workshop materials, please cite them as below."
+message: >-
+  Attribution guide: (1) For conceptual frameworks, taxonomy, or ML foundations from Part 1 (WS1),
+  please cite the primary FRB-CESAB training course 'AI for Ecologists: A Toolkit' (Blondel et al., 2026;
+  https://ai-ecol.github.io/). (2) For the applied ecotoxicology methodology, GUTS/DR experimental design
+  audit, and preliminary results from Part 2 (WS2), please cite this repository as below.
 type: dataset
 authors:
   - family-names: "Fow Esteves"
@@ -10,8 +14,10 @@ authors:
 repository-code: "https://github.com/AnthonyFow/bioeenvis_ai_workshop"
 url: "https://AnthonyFow.github.io/bioeenvis_ai_workshop"
 abstract: >-
-  Two-part FR BioEEnViS knowledge-sharing seminar materials (Part 1: Philosophy, Taxonomy & ML Foundations;
-  Part 2: Beyond Standardised Guidelines — Explainable ML Case Study for Model-Guided Ecotoxicological Study Designs).
+  Two-part FR BioEEnViS knowledge-sharing seminar materials. Part 1 (WS1) synthesizes conceptual
+  foundations and epistemic guardrails from the FRB-CESAB course 'AI for Ecologists: A Toolkit'.
+  Part 2 (WS2) presents original doctoral research on explainable Machine Learning for auditing
+  and guiding experimental designs in mechanistic (GUTS) and empirical (DR) survival modelling.
 keywords:
   - ecotoxicology
   - machine learning
@@ -21,5 +27,34 @@ keywords:
   - experimental design
   - Quarto
 license: CC-BY-4.0
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-15"
+references:
+  - type: generic
+    title: "AI for ecologists: a toolkit for beginners (FRB-CESAB training course)"
+    authors:
+      - family-names: "Blondel"
+        given-names: "L."
+      - family-names: "Bourel"
+        given-names: "B."
+      - family-names: "Challand"
+        given-names: "M."
+      - family-names: "Coux"
+        given-names: "C."
+      - family-names: "Justeau-Allaire"
+        given-names: "D."
+      - family-names: "Frelat"
+        given-names: "R."
+      - family-names: "Marcos"
+        given-names: "D."
+      - family-names: "Servajean"
+        given-names: "M."
+      - family-names: "Tieo"
+        given-names: "S. M."
+      - family-names: "Tresson"
+        given-names: "P."
+      - family-names: "Ubilla"
+        given-names: "P."
+    year: 2026
+    url: "https://ai-ecol.github.io/"
+    notes: "Primary reference for conceptual foundations and ML taxonomy synthesized in Part 1 (WS1)."
