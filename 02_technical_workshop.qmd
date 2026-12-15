@@ -1580,5 +1580,5 @@ FR BioEEnViS Knowledge-Sharing Seminar · LBBE / INRAE · December 16, 2026
 :::
 
 ::: {.footer}
-[Built with [Quarto](https://quarto.org)]{style="color: #e9ecef;"}
+[Built with [Quarto](https://quarto.org) · DOI: [10.5281/zenodo.25234390](https://doi.org/10.5281/zenodo.25234390)]{style="color: #e9ecef;"}
 :::
